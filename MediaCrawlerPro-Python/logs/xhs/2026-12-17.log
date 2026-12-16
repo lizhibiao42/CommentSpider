@@ -1,0 +1,502 @@
+2026-12-17 00:53:51 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: xhs-note, title: title
+2026-12-17 00:53:51 | INFO     | __init__.py:update_douyin_aweme:59                           - [store.douyin.update_douyin_aweme] douyin aweme, id: dy-aweme, title: title
+2026-12-17 00:53:51 | INFO     | __init__.py:update_kuaishou_video:58                         - [store.kuaishou.update_kuaishou_video] kuaishou video, id: ks-video, title: title
+2026-12-17 00:53:51 | INFO     | __init__.py:update_bilibili_video:37                         - [store.bilibili.update_bilibili_video] bilibili bvid: BV100, title:title
+2026-12-17 00:53:51 | INFO     | __init__.py:update_weibo_note:37                             - [store.weibo.update_weibo_note] weibo note id:wb-note, title:content ...
+2026-12-17 00:53:51 | INFO     | __init__.py:update_tieba_note:54                             - [store.tieba.update_tieba_note] tieba note_id: tb-note, note_title: title
+2026-12-17 00:53:51 | INFO     | __init__.py:update_zhihu_content:55                          - [store.zhihu.update_zhihu_content] content id: zh-content content type: answer content desc:  
+2026-12-17 00:53:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: xhs-note, comment_id: xhs-comment
+2026-12-17 00:53:51 | INFO     | __init__.py:update_dy_aweme_comment:97                       - [store.douyin.update_dy_aweme_comment] douyin aweme comment, aweme_id: dy-aweme, comment_id: dy-comment
+2026-12-17 00:53:51 | INFO     | __init__.py:update_ks_video_comment:86                       - [store.kuaishou.update_ks_video_comment] kuaishou video comment, video_id: ks-video, comment_id: ks-comment
+2026-12-17 00:53:51 | INFO     | __init__.py:update_bilibili_video_comment:58                 - [store.bilibili.update_bilibili_video_comment] Bilibili video comment: bili-comment, content: comment
+2026-12-17 00:53:51 | INFO     | __init__.py:update_weibo_note_comment:54                     - [store.weibo.update_weibo_note_comment] Weibo note comment: wb-comment, content: comment ...
+2026-12-17 00:53:51 | INFO     | __init__.py:update_tieba_note_comment:87                     - [store.tieba.update_tieba_note_comment] tieba note id: tb-note comment:comment
+2026-12-17 00:53:51 | INFO     | __init__.py:update_zhihu_content_comment:91                  - [store.zhihu.update_zhihu_note_comment] zhihu content comment:{'comment_id': 'zh-comment', 'parent_comment_id': '', 'content': 'comment', 'publish_time': 1, 'sub_comment_count': 0, 'like_count': 0, 'dislike_count': 0, 'content_id': 'zh-content', 'content_type': 'answer', 'creator_hash': 'b0d05a46eb3cdbcf', 'user_nickname': 'P***K', 'last_modify_ts': 1797440031802}
+2026-12-17 00:53:51 | WARNING  | db.py:_ensure_sqlite_creator_tables_compatibility:705        - [ensure_privacy_schema_compatibility] legacy creator table xhs_creator is preserved; new privacy schema no longer creates creator profile tables
+2026-12-17 00:53:51 | INFO     | db.py:_ensure_privacy_table_compatibility:541                - [ensure_privacy_schema_compatibility] added xhs_creator.creator_hash
+2026-12-17 00:53:51 | INFO     | db.py:_backfill_creator_hash:599                             - [ensure_privacy_schema_compatibility] backfilled 1 xhs_creator.creator_hash values
+2026-12-17 00:53:51 | INFO     | db.py:_mask_existing_nicknames:639                           - [ensure_privacy_schema_compatibility] masked 1 xhs_creator.nickname values
+2026-12-17 00:53:51 | INFO     | db.py:_scrub_legacy_privacy_columns:676                      - [ensure_privacy_schema_compatibility] scrubbed 1 xhs_creator.user_id values
+2026-12-17 00:53:51 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_creator.ip_location values
+2026-12-17 00:53:51 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_creator.avatar values
+2026-12-17 00:53:51 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_creator still has legacy privacy columns avatar,ip_location,user_id; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:53:51 | INFO     | db.py:_ensure_privacy_table_compatibility:541                - [ensure_privacy_schema_compatibility] added xhs_note.creator_hash
+2026-12-17 00:53:51 | INFO     | db.py:_backfill_creator_hash:599                             - [ensure_privacy_schema_compatibility] backfilled 1 xhs_note.creator_hash values
+2026-12-17 00:53:51 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_note.avatar values
+2026-12-17 00:53:51 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_note still has legacy privacy columns avatar; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:53:51 | WARNING  | db.py:_ensure_sqlite_creator_tables_compatibility:705        - [ensure_privacy_schema_compatibility] legacy creator table xhs_creator is preserved; new privacy schema no longer creates creator profile tables
+2026-12-17 00:53:51 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_creator still has legacy privacy columns avatar,ip_location,user_id; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:53:51 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_note still has legacy privacy columns avatar; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.sec_uid
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_uid
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_unique_id
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_avatar
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.ip_label
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.sec_uid
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_uid
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_unique_id
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_avatar
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.ip_label
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.user_id
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.creator_avatar
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.ip_location
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.user_id
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.creator_avatar
+2026-12-17 00:53:52 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.ip_location
+2026-12-17 00:53:53 | INFO     | db.py:init_db:52                                             - [init_db] start init mediacrawler db connect object, DB_TYPE=mysql
+2026-12-17 00:53:53 | INFO     | db.py:init_table_schema:91                                   - [init_table_schema] begin init db table schema, DB_TYPE=mysql ...
+2026-12-17 00:53:53 | INFO     | db.py:init_table_schema:104                                  - [init_table_schema] db table schema already init, skip init table schema
+2026-12-17 00:53:56 | INFO     | db.py:init_db:65                                             - [init_db] end init mediacrawler db connect object
+2026-12-17 00:53:56 | INFO     | db.py:close:72                                               - [close] close mediacrawler db connection
+2026-12-17 00:53:57 | INFO     | comment_processor.py:get_video_all_comments:143              - [CommentProcessor.get_note_all_comments] Lastest comment cursor: 1
+2026-12-17 00:53:57 | INFO     | comment_processor.py:get_video_all_comments:185              - [CommentProcessor.get_note_all_comments] The number of comments exceeds the limit: 2
+2026-12-17 00:53:57 | INFO     | db.py:ensure_bilibili_comment_pictures_compatibility:198     - [ensure_bilibili_comment_pictures_compatibility] added bilibili_video_comment.pictures
+2026-12-17 00:53:57 | WARNING  | checkpoint_store.py:_read_checkpoint_file:176                - [CheckpointJsonFileRepo] 检查点文件损坏，跳过: dy_search_broken.json (1 validation error for Checkpoint
+  Invalid JSON: EOF while parsing a string at line 1 column 31 [type=json_invalid, input_value='{"platform": "dy", "mode": "sea', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/json_invalid)
+2026-12-17 00:53:57 | WARNING  | checkpoint_store.py:_read_checkpoint_file:176                - [CheckpointJsonFileRepo] 检查点文件损坏，跳过: dy_search_broken.json (1 validation error for Checkpoint
+  Invalid JSON: expected ident at line 1 column 2 [type=json_invalid, input_value='not json at all', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/json_invalid)
+2026-12-17 00:53:57 | WARNING  | checkpoint_store.py:_read_checkpoint_file:176                - [CheckpointJsonFileRepo] 检查点文件损坏，跳过: dy_search_x.json (1 validation error for Checkpoint
+  Invalid JSON: key must be a string at line 1 column 2 [type=json_invalid, input_value='{oops', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/json_invalid)
+2026-12-17 00:54:11 | INFO     | core.py:start:140                                            - [XiaoHongShuCrawler.start] Xhs Crawler finished ...
+2026-12-17 00:54:11 | INFO     | core.py:start:139                                            - [DouYinCrawler.start] Douyin Crawler finished ...
+2026-12-17 00:54:11 | INFO     | core.py:start:141                                            - [KuaiShouCrawler.start] Kuaishou Crawler finished ...
+2026-12-17 00:54:11 | INFO     | core.py:start:135                                            - [BilibiliCrawler.start] Bilibili Crawler finished ...
+2026-12-17 00:54:11 | INFO     | core.py:start:124                                            - [WeiboCrawler.start] Weibo Crawler finished ...
+2026-12-17 00:54:11 | INFO     | core.py:start:125                                            - [TieBaCrawler.start] Tieba Crawler finished ...
+2026-12-17 00:54:11 | INFO     | core.py:start:140                                            - [ZhihuCrawler.start] Zhihu Crawler finished ...
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:86                - [HotSearchHandler.get_hot_search_notes] Begin get weibo hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:142               - [HotSearchHandler.get_hot_search_notes] Search hot topic: 热搜词1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:142               - [HotSearchHandler.get_hot_search_notes] Search hot topic: 热搜词2
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:219               - [HotSearchHandler.get_hot_search_notes] Saved 2 weibo notes from hot search topics
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:86                - [HotSearchHandler.get_hot_search_notes] Begin get weibo hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:100               - [HotSearchHandler.get_hot_search_notes] No hot search topics
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:86                - [HotSearchHandler.get_hot_search_notes] Begin get weibo hot search
+2026-12-17 00:54:11 | INFO     | hot_search_checkpoint.py:load_or_create_hot_search_checkpoint:58 - [HotSearchHandler.get_hot_search_notes] Auto resume unfinished hot-search snapshot: auto_resume_wb_hot, hot index: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:142               - [HotSearchHandler.get_hot_search_notes] Search hot topic: 自动续爬
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:219               - [HotSearchHandler.get_hot_search_notes] Saved 1 weibo notes from hot search topics
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:95               - [HotSearchHandler.get_hot_search_videos] Begin get bilibili hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:191              - [HotSearchHandler.get_hot_search_videos] Saved 2 bilibili videos from hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:102              - [HotSearchHandler.get_hot_search_videos] Begin get kuaishou hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:169              - [HotSearchHandler.get_hot_search_videos] Get hot videos, cursor: , start index: 0, video count: 2
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:204              - [HotSearchHandler.get_hot_search_videos] Saved 2 kuaishou videos from hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:86               - [HotSearchHandler.get_hot_search_awemes] Begin get douyin hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:138              - [HotSearchHandler.get_hot_search_awemes] Get hot topic awemes: 无代表视频, rank: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:138              - [HotSearchHandler.get_hot_search_awemes] Get hot topic awemes: 抖音热搜1, rank: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:138              - [HotSearchHandler.get_hot_search_awemes] Get hot topic awemes: 抖音热搜2, rank: 2
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:198              - [HotSearchHandler.get_hot_search_awemes] Saved 2 douyin awemes from hot search topics
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:89             - [HotSearchHandler.get_hot_search_contents] Begin get zhihu hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:150            - [HotSearchHandler.get_hot_search_contents] Get hot question answers: 无回答热榜, question_id: q_no_answer
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:150            - [HotSearchHandler.get_hot_search_contents] Get hot question answers: 知乎热榜1, question_id: q1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:150            - [HotSearchHandler.get_hot_search_contents] Get hot question answers: 知乎热榜2, question_id: q2
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:251            - [HotSearchHandler.get_hot_search_contents] Saved 2 zhihu contents from hot search questions
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:86                - [HotSearchHandler.get_hot_search_notes] Begin get weibo hot search
+2026-12-17 00:54:11 | INFO     | hot_search_checkpoint.py:load_or_create_hot_search_checkpoint:53 - [HotSearchHandler.get_hot_search_notes] Resume specified checkpoint: resume_wb_hot, hot index: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:142               - [HotSearchHandler.get_hot_search_notes] Search hot topic: 继续热搜
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:142               - [HotSearchHandler.get_hot_search_notes] Search hot topic: 后续热搜
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_notes:219               - [HotSearchHandler.get_hot_search_notes] Saved 3 weibo notes from hot search topics
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:86               - [HotSearchHandler.get_hot_search_awemes] Begin get douyin hot search
+2026-12-17 00:54:11 | INFO     | hot_search_checkpoint.py:load_or_create_hot_search_checkpoint:53 - [HotSearchHandler.get_hot_search_awemes] Resume specified checkpoint: resume_dy_hot, hot index: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:138              - [HotSearchHandler.get_hot_search_awemes] Get hot topic awemes: 继续抖音, rank: 2
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:138              - [HotSearchHandler.get_hot_search_awemes] Get hot topic awemes: 后续抖音, rank: 3
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_awemes:198              - [HotSearchHandler.get_hot_search_awemes] Saved 3 douyin awemes from hot search topics
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:95               - [HotSearchHandler.get_hot_search_videos] Begin get bilibili hot search
+2026-12-17 00:54:11 | INFO     | hot_search_checkpoint.py:load_or_create_hot_search_checkpoint:53 - [HotSearchHandler.get_hot_search_videos] Resume specified checkpoint: resume_bili_hot, hot index: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:191              - [HotSearchHandler.get_hot_search_videos] Saved 3 bilibili videos from hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:102              - [HotSearchHandler.get_hot_search_videos] Begin get kuaishou hot search
+2026-12-17 00:54:11 | INFO     | hot_search_checkpoint.py:load_or_create_hot_search_checkpoint:53 - [HotSearchHandler.get_hot_search_videos] Resume specified checkpoint: resume_ks_hot, hot index: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:169              - [HotSearchHandler.get_hot_search_videos] Get hot videos, cursor: , start index: 1, video count: 2
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_videos:204              - [HotSearchHandler.get_hot_search_videos] Saved 3 kuaishou videos from hot search
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:89             - [HotSearchHandler.get_hot_search_contents] Begin get zhihu hot search
+2026-12-17 00:54:11 | INFO     | hot_search_checkpoint.py:load_or_create_hot_search_checkpoint:53 - [HotSearchHandler.get_hot_search_contents] Resume specified checkpoint: resume_zhihu_hot, hot index: 1
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:150            - [HotSearchHandler.get_hot_search_contents] Get hot question answers: 继续知乎, question_id: q_next
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:150            - [HotSearchHandler.get_hot_search_contents] Get hot question answers: 后续知乎, question_id: q_later
+2026-12-17 00:54:11 | INFO     | hot_search_handler.py:get_hot_search_contents:251            - [HotSearchHandler.get_hot_search_contents] Saved 3 zhihu contents from hot search questions
+2026-12-17 00:54:11 | INFO     | __init__.py:update_dy_aweme_comment:97                       - [store.douyin.update_dy_aweme_comment] douyin aweme comment, aweme_id: a1, comment_id: c1
+2026-12-17 00:54:11 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: n1, comment_id: c1
+2026-12-17 00:54:13 | ERROR    | kuaidl_proxy.py:get_proxies:103                              - [KuaiDaiLiProxy.get_proxies]  code not 0 and msg:missing parameters
+2026-12-17 00:54:13 | INFO     | comment_processor.py:get_post_comments:145                   - [RedditCommentProcessor] post_id=p1, saved_comments=3
+2026-12-17 00:54:13 | INFO     | comment_processor.py:get_post_comments:145                   - [RedditCommentProcessor] post_id=p1, saved_comments=3
+2026-12-17 00:54:13 | INFO     | search_handler.py:handle:90                                  - [RedditSearchHandler] keyword=kimi k3, page=1, saved=0, remaining=2
+2026-12-17 00:54:13 | INFO     | search_handler.py:handle:130                                 - [RedditSearchHandler] Reddit keyword crawl finished
+2026-12-17 00:54:13 | INFO     | detail_handler.py:handle:87                                  - [RedditDetailHandler] Reddit detail crawl finished
+2026-12-17 00:54:13 | INFO     | creator_handler.py:handle:128                                - [RedditCreatorHandler] creator_index=0, saved=0, remaining=3, after=
+2026-12-17 00:54:13 | INFO     | creator_handler.py:handle:128                                - [RedditCreatorHandler] creator_index=0, saved=2, remaining=1, after=t3_p2
+2026-12-17 00:54:13 | INFO     | creator_handler.py:handle:176                                - [RedditCreatorHandler] Reddit creator crawl finished
+2026-12-17 00:54:13 | INFO     | creator_handler.py:_load_or_create_checkpoint:82             - [RedditCreatorHandler] resume checkpoint=reddit_creator_resume_test, state={"creator_index":0,"after":"t3_saved"}
+2026-12-17 00:54:13 | INFO     | creator_handler.py:handle:128                                - [RedditCreatorHandler] creator_index=0, saved=1, remaining=1, after=t3_saved
+2026-12-17 00:54:13 | INFO     | creator_handler.py:handle:176                                - [RedditCreatorHandler] Reddit creator crawl finished
+2026-12-17 00:54:15 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: xhs-note, title: title
+2026-12-17 00:54:15 | INFO     | __init__.py:update_douyin_aweme:59                           - [store.douyin.update_douyin_aweme] douyin aweme, id: dy-aweme, title: title
+2026-12-17 00:54:15 | INFO     | __init__.py:update_kuaishou_video:58                         - [store.kuaishou.update_kuaishou_video] kuaishou video, id: ks-video, title: title
+2026-12-17 00:54:15 | INFO     | __init__.py:update_bilibili_video:37                         - [store.bilibili.update_bilibili_video] bilibili bvid: BV100, title:title
+2026-12-17 00:54:15 | INFO     | __init__.py:update_weibo_note:37                             - [store.weibo.update_weibo_note] weibo note id:wb-note, title:content ...
+2026-12-17 00:54:15 | INFO     | __init__.py:update_tieba_note:54                             - [store.tieba.update_tieba_note] tieba note_id: tb-note, note_title: title
+2026-12-17 00:54:15 | INFO     | __init__.py:update_zhihu_content:55                          - [store.zhihu.update_zhihu_content] content id: zh-content content type: answer content desc:  
+2026-12-17 00:54:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: xhs-note, comment_id: xhs-comment
+2026-12-17 00:54:15 | INFO     | __init__.py:update_dy_aweme_comment:97                       - [store.douyin.update_dy_aweme_comment] douyin aweme comment, aweme_id: dy-aweme, comment_id: dy-comment
+2026-12-17 00:54:15 | INFO     | __init__.py:update_ks_video_comment:86                       - [store.kuaishou.update_ks_video_comment] kuaishou video comment, video_id: ks-video, comment_id: ks-comment
+2026-12-17 00:54:15 | INFO     | __init__.py:update_bilibili_video_comment:58                 - [store.bilibili.update_bilibili_video_comment] Bilibili video comment: bili-comment, content: comment
+2026-12-17 00:54:15 | INFO     | __init__.py:update_weibo_note_comment:54                     - [store.weibo.update_weibo_note_comment] Weibo note comment: wb-comment, content: comment ...
+2026-12-17 00:54:15 | INFO     | __init__.py:update_tieba_note_comment:87                     - [store.tieba.update_tieba_note_comment] tieba note id: tb-note comment:comment
+2026-12-17 00:54:15 | INFO     | __init__.py:update_zhihu_content_comment:91                  - [store.zhihu.update_zhihu_note_comment] zhihu content comment:{'comment_id': 'zh-comment', 'parent_comment_id': '', 'content': 'comment', 'publish_time': 1, 'sub_comment_count': 0, 'like_count': 0, 'dislike_count': 0, 'content_id': 'zh-content', 'content_type': 'answer', 'creator_hash': 'b0d05a46eb3cdbcf', 'user_nickname': 'P***K', 'last_modify_ts': 1797440055163}
+2026-12-17 00:54:15 | WARNING  | db.py:_ensure_sqlite_creator_tables_compatibility:705        - [ensure_privacy_schema_compatibility] legacy creator table xhs_creator is preserved; new privacy schema no longer creates creator profile tables
+2026-12-17 00:54:15 | INFO     | db.py:_ensure_privacy_table_compatibility:541                - [ensure_privacy_schema_compatibility] added xhs_creator.creator_hash
+2026-12-17 00:54:15 | INFO     | db.py:_backfill_creator_hash:599                             - [ensure_privacy_schema_compatibility] backfilled 1 xhs_creator.creator_hash values
+2026-12-17 00:54:15 | INFO     | db.py:_mask_existing_nicknames:639                           - [ensure_privacy_schema_compatibility] masked 1 xhs_creator.nickname values
+2026-12-17 00:54:15 | INFO     | db.py:_scrub_legacy_privacy_columns:676                      - [ensure_privacy_schema_compatibility] scrubbed 1 xhs_creator.user_id values
+2026-12-17 00:54:15 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_creator.ip_location values
+2026-12-17 00:54:15 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_creator.avatar values
+2026-12-17 00:54:15 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_creator still has legacy privacy columns avatar,ip_location,user_id; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:54:15 | INFO     | db.py:_ensure_privacy_table_compatibility:541                - [ensure_privacy_schema_compatibility] added xhs_note.creator_hash
+2026-12-17 00:54:15 | INFO     | db.py:_backfill_creator_hash:599                             - [ensure_privacy_schema_compatibility] backfilled 1 xhs_note.creator_hash values
+2026-12-17 00:54:15 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_note.avatar values
+2026-12-17 00:54:15 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_note still has legacy privacy columns avatar; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:54:15 | WARNING  | db.py:_ensure_sqlite_creator_tables_compatibility:705        - [ensure_privacy_schema_compatibility] legacy creator table xhs_creator is preserved; new privacy schema no longer creates creator profile tables
+2026-12-17 00:54:15 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_creator still has legacy privacy columns avatar,ip_location,user_id; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:54:15 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_note still has legacy privacy columns avatar; values are scrubbed and columns are preserved for compatibility
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.sec_uid
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_uid
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_unique_id
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_avatar
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.ip_label
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.sec_uid
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_uid
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_unique_id
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_avatar
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.ip_label
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.user_id
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.creator_avatar
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.ip_location
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.user_id
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.creator_avatar
+2026-12-17 00:54:15 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.ip_location
+2026-12-17 00:54:15 | INFO     | search_handler.py:search:111                                 - [SearchHandler.search] Begin search baidu tieba keywords
+2026-12-17 00:54:15 | INFO     | search_handler.py:search:139                                 - [SearchHandler.search] Load lastest checkpoint: tieba_search_resume
+2026-12-17 00:54:15 | INFO     | search_handler.py:search:160                                 - [SearchHandler.search] Current search keyword: 编程
+2026-12-17 00:54:15 | INFO     | search_handler.py:search:166                                 - [SearchHandler.search] search tieba keyword: 编程, page: 2
+2026-12-17 00:54:15 | INFO     | search_handler.py:search:177                                 - [SearchHandler.search] Search note list is empty
+2026-12-17 00:54:15 | INFO     | search_handler.py:get_specified_tieba_notes:247              - [SearchHandler.get_specified_tieba_notes] Begin get specified tieba notes
+2026-12-17 00:54:15 | INFO     | search_handler.py:get_specified_tieba_notes:266              - [SearchHandler.get_specified_tieba_notes] Load lastest checkpoint: tieba_forum_resume
+2026-12-17 00:54:15 | INFO     | search_handler.py:get_specified_tieba_notes:288              - [SearchHandler.get_specified_tieba_notes] Begin get tieba name: 编程
+2026-12-17 00:54:15 | INFO     | search_handler.py:get_specified_tieba_notes:303              - [SearchHandler.get_specified_tieba_notes] tieba name: 编程 note list len: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:get_specified_tieba_notes:298              - [SearchHandler.get_specified_tieba_notes] Get note list is empty
+2026-12-17 00:54:16 | INFO     | creator_handler.py:get_all_notes_by_creator:208              - [CreatorHandler.get_all_notes_by_creator] got portrait:tb.1.creator notes len : 0
+2026-12-17 00:54:16 | INFO     | comment_processor.py:get_note_all_comments:129               - [CommentProcessor.get_note_all_comments] Lastest comment cursor: 2
+2026-12-17 00:54:16 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note note-1 all comments, current_comment_cursor: 
+2026-12-17 00:54:16 | WARNING  | comment_processor.py:get_note_all_comments:173               - [CommentProcessor.get_note_all_comments] note note-1 连续 2 页空评论且游标未推进，停止翻页
+2026-12-17 00:54:16 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note note-1 all comments, current_comment_cursor: 
+2026-12-17 00:54:16 | WARNING  | comment_processor.py:get_comments_all_sub_comments:308       - [CommentProcessor.get_comments_all_sub_comments] note note-1 root_comment root-1 二级评论游标停滞，等待后续重试
+2026-12-17 00:54:16 | WARNING  | comment_processor.py:get_note_all_comments:196               - [CommentProcessor.get_note_all_comments] note note-1 的二级评论未完整抓取，保留当前页游标等待重试
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 测试词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 测试词, page: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 测试词, page: 2
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=测试词 finished, data_found=True, error=False, status=1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 坏词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 1
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:259                                 - [SearchHandler.search] Search notes error: 模拟接口异常
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:263                                 - ------------------------------------------记录当前爬取的关键词和页码------------------------------------------
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:270                                 - ------------------------------------------记录当前爬取的关键词和页码---------------------------------------------------
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:274                                 - [SearchHandler.search] 已记录失败关键词和页码，下次断点续爬会优先重试
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=坏词 finished, data_found=False, error=True, status=-2
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 好词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 2
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=好词 finished, data_found=True, error=False, status=1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 坏词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 1
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:259                                 - [SearchHandler.search] Search notes error: 模拟接口异常
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:263                                 - ------------------------------------------记录当前爬取的关键词和页码------------------------------------------
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 00:54:16 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:270                                 - ------------------------------------------记录当前爬取的关键词和页码---------------------------------------------------
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:274                                 - [SearchHandler.search] 已记录失败关键词和页码，下次断点续爬会优先重试
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=坏词 finished, data_found=False, error=True, status=-2
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 好词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 2
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=好词 finished, data_found=True, error=False, status=1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:120                                 - [SearchHandler.search] Load lastest checkpoint: xhs_search_test
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 坏词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 2
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=坏词 finished, data_found=True, error=False, status=1
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 好词
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 3
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 00:54:16 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 00:54:16 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=好词 finished, data_found=True, error=False, status=1
+2026-12-17 00:56:18 | INFO     | db.py:init_db:52                                             - [init_db] start init mediacrawler db connect object, DB_TYPE=mysql
+2026-12-17 00:56:18 | INFO     | db.py:init_table_schema:91                                   - [init_table_schema] begin init db table schema, DB_TYPE=mysql ...
+2026-12-17 00:56:18 | INFO     | db.py:init_table_schema:104                                  - [init_table_schema] db table schema already init, skip init table schema
+2026-12-17 00:56:21 | INFO     | db.py:init_db:65                                             - [init_db] end init mediacrawler db connect object
+2026-12-17 00:56:21 | INFO     | main.py:main:97                                              - [main] KEYWORD_SOURCE=DATABASE，使用 keywords 表作为关键词来源
+2026-12-17 00:56:21 | INFO     | main.py:main:98                                              - [main] SEARCH_FILTER=DATABASE
+2026-12-17 00:56:21 | INFO     | main.py:main:105                                             - [main] 已从数据库加载 3 个关键词: ['北京家教', '上海家教', '广东家教']
+2026-12-17 00:56:21 | INFO     | core.py:async_initialize:88                                  - [XiaoHongShuCrawler.async_initialize] Begin async initialize
+2026-12-17 00:56:21 | INFO     | pool.py:load_accounts_from_mysql:101                         - [AccountPoolManager.load_accounts_from_mysql] load account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-17 00:56:21 | INFO     | pool.py:load_accounts_from_mysql:104                         - [AccountPoolManager.load_accounts_from_mysql] all account load success
+2026-12-17 00:56:21 | INFO     | client.py:update_account_info:103                            - [XiaoHongShuClient.update_account_info] try to get a new account
+2026-12-17 00:56:21 | INFO     | pool.py:get_active_account:211                               - [AccountPoolManager.get_active_account] get active account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-17 00:56:21 | INFO     | sign_client.py:pong_sign_server:184                          - [XhsSignClient.pong_sign_server] test xhs sign server is alive
+2026-12-17 00:57:00 | INFO     | db.py:init_db:52                                             - [init_db] start init mediacrawler db connect object, DB_TYPE=mysql
+2026-12-17 00:57:00 | INFO     | db.py:init_table_schema:91                                   - [init_table_schema] begin init db table schema, DB_TYPE=mysql ...
+2026-12-17 00:57:00 | INFO     | db.py:init_table_schema:104                                  - [init_table_schema] db table schema already init, skip init table schema
+2026-12-17 00:57:03 | INFO     | db.py:init_db:65                                             - [init_db] end init mediacrawler db connect object
+2026-12-17 00:57:03 | INFO     | main.py:main:97                                              - [main] KEYWORD_SOURCE=DATABASE，使用 keywords 表作为关键词来源
+2026-12-17 00:57:03 | INFO     | main.py:main:98                                              - [main] SEARCH_FILTER=DATABASE
+2026-12-17 00:57:03 | INFO     | main.py:main:105                                             - [main] 已从数据库加载 3 个关键词: ['北京家教', '上海家教', '广东家教']
+2026-12-17 00:57:03 | INFO     | core.py:async_initialize:88                                  - [XiaoHongShuCrawler.async_initialize] Begin async initialize
+2026-12-17 00:57:03 | INFO     | pool.py:load_accounts_from_mysql:101                         - [AccountPoolManager.load_accounts_from_mysql] load account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-17 00:57:03 | INFO     | pool.py:load_accounts_from_mysql:104                         - [AccountPoolManager.load_accounts_from_mysql] all account load success
+2026-12-17 00:57:03 | INFO     | client.py:update_account_info:103                            - [XiaoHongShuClient.update_account_info] try to get a new account
+2026-12-17 00:57:03 | INFO     | pool.py:get_active_account:211                               - [AccountPoolManager.get_active_account] get active account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-17 00:57:03 | INFO     | sign_client.py:pong_sign_server:184                          - [XhsSignClient.pong_sign_server] test xhs sign server is alive
+2026-12-17 00:57:03 | INFO     | sign_client.py:pong_sign_server:186                          - [XhsSignClient.pong_sign_server] xhs sign server is alive
+2026-12-17 00:57:03 | INFO     | client.py:pong:342                                           - [XiaoHongShuClient.pong] Begin to check account: lizhihu login state...
+2026-12-17 00:57:03 | INFO     | client.py:pong:356                                           - [XiaoHongShuClient.pong] Login state result: True
+2026-12-17 00:57:03 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 00:57:03 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 北京家教
+2026-12-17 00:57:03 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 北京家教, page: 1
+2026-12-17 00:57:04 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-17 00:57:04 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22b250000000002501c6cf, title: 家教陪读，找家长
+2026-12-17 00:57:05 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22a98c000000000202f518, title: 大兴/西城英语家教 ｜UCL 翻译硕士｜雅思 7.5
+2026-12-17 00:57:07 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b229a4d0000000009014a0a, title: 线上老师1V1带练，不浪费娃的时间
+2026-12-17 00:57:08 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1dfc67000000002a0065be, title: 北京朝阳招英语家教·4岁男孩
+2026-12-17 00:57:09 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1eac14000000002601107c, title: 寻找一位北理工良乡校区的大一新生陪读，女生优先，家在良乡。 
+2026-12-17 00:57:10 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22376d000000000f028ff3, title: 北大在读｜北京一对一家教（可试讲）
+2026-12-17 00:57:11 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2232db000000000f02b529, title: 昨天北京试课，聊起之前换老师的经历，特别有共鸣。
+有的老师讲
+2026-12-17 00:57:13 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22274e000000001b02ab02, title: 我是中国农业大学的在讀女大学生
+2026-12-17 00:57:14 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b221fe1000000000f028b81, title: 北京朝阳钢琴老师|中国音乐学院钢琴系
+2026-12-17 00:57:15 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b220aa500000000260124f6, title: 在北京约家教试课，妈妈一定要留意这5点✅
+2026-12-17 00:57:16 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b21f415000000000401b8ff, title: 北师大本硕 上门体育家教
+2026-12-17 00:57:18 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b210902000000000902fe68, title: 课程太闲找活干
+2026-12-17 00:57:19 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20e922000000000202eac0, title: 北京的叔叔阿姨你们好
+2026-12-17 00:57:20 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20e1ec000000001203c5de, title: 我是清华大学的在讀女大学生
+2026-12-17 00:57:21 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a32af000000001b029443, title: 坐标北京 真的有家长吗
+2026-12-17 00:57:22 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20de230000000009019f68, title: 北京试课记录
+2026-12-17 00:57:24 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20dd35000000002501c116, title: 北京西城区找家庭陪伴师，男孩，目前上一年级，需要培养学习习惯
+2026-12-17 00:57:25 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20dc160000000026010dd7, title: 北京的叔叔阿姨好，我是北京大学的在讀女生
+2026-12-17 00:57:26 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20c35d0000000004027660, title: 北京东城一对一❗️码住
+2026-12-17 00:57:27 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fbadf0000000015026c92, title: 有没有人要兼职
+2026-12-17 00:57:28 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b22b250000000002501c6cf', '6b22a98c000000000202f518', '6b229a4d0000000009014a0a', '6b1dfc67000000002a0065be', '6b1eac14000000002601107c', '6b22376d000000000f028ff3', '6b2232db000000000f02b529', '6b22274e000000001b02ab02', '6b221fe1000000000f028b81', '6b220aa500000000260124f6', '6b21f415000000000401b8ff', '6b210902000000000902fe68', '6b20e922000000000202eac0', '6b20e1ec000000001203c5de', '6b1a32af000000001b029443', '6b20de230000000009019f68', '6b20dd35000000002501c116', '6b20dc160000000026010dd7', '6b20c35d0000000004027660', '6b1fbadf0000000015026c92']
+2026-12-17 00:57:28 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22b250000000002501c6cf
+2026-12-17 00:57:28 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22b250000000002501c6cf all comments, current_comment_cursor: 
+2026-12-17 00:57:29 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22a98c000000000202f518
+2026-12-17 00:57:29 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22a98c000000000202f518 all comments, current_comment_cursor: 
+2026-12-17 00:57:30 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b22a98c000000000202f518, comment_id: 6b22ab79000000002c0399be
+2026-12-17 00:57:31 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b229a4d0000000009014a0a
+2026-12-17 00:57:31 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b229a4d0000000009014a0a all comments, current_comment_cursor: 
+2026-12-17 00:57:32 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1dfc67000000002a0065be
+2026-12-17 00:57:32 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1dfc67000000002a0065be all comments, current_comment_cursor: 
+2026-12-17 00:57:32 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1dfc67000000002a0065be, comment_id: 6b1e07190000000033004f46
+2026-12-17 00:57:33 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1eac14000000002601107c
+2026-12-17 00:57:33 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1eac14000000002601107c all comments, current_comment_cursor: 
+2026-12-17 00:57:33 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b2150bb00000000330062fb
+2026-12-17 00:57:33 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b214e9d000000002c0175e0
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b216a37000000002f02d3f7
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b214d24000000002c03b2ee
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b229aae000000002c0143b1
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b21eb710000000033005a47
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b218768000000003401734d
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b21ea22000000002f02df96
+2026-12-17 00:57:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b216bd6000000002c0253de
+2026-12-17 00:57:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b215321000000002c007945
+2026-12-17 00:57:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b21558d000000002701de6f
+2026-12-17 00:57:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b2155c0000000002c03a3e6
+2026-12-17 00:57:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b2155f20000000033007f21
+2026-12-17 00:57:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b2156070000000034018c6d
+2026-12-17 00:57:36 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b215551000000002c038ee4
+2026-12-17 00:57:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b21c4b3000000002f02d82c
+2026-12-17 00:57:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b215555000000002c0144c6
+2026-12-17 00:57:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b2160170000000034004f82
+2026-12-17 00:57:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b215dca0000000034015068
+2026-12-17 00:57:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b2156110000000034005101
+2026-12-17 00:57:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b21d247000000002d0010b5
+2026-12-17 00:57:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eac14000000002601107c, comment_id: 6b21fefa000000002c03a8ef
+2026-12-17 00:57:38 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22376d000000000f028ff3
+2026-12-17 00:57:38 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22376d000000000f028ff3 all comments, current_comment_cursor: 
+2026-12-17 00:57:39 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2232db000000000f02b529
+2026-12-17 00:57:39 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2232db000000000f02b529 all comments, current_comment_cursor: 
+2026-12-17 00:57:40 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22274e000000001b02ab02
+2026-12-17 00:57:40 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22274e000000001b02ab02 all comments, current_comment_cursor: 
+2026-12-17 00:57:42 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b221fe1000000000f028b81
+2026-12-17 00:57:42 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b221fe1000000000f028b81 all comments, current_comment_cursor: 
+2026-12-17 00:57:43 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b220aa500000000260124f6
+2026-12-17 00:57:43 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b220aa500000000260124f6 all comments, current_comment_cursor: 
+2026-12-17 00:57:44 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b21f415000000000401b8ff
+2026-12-17 00:57:44 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b21f415000000000401b8ff all comments, current_comment_cursor: 
+2026-12-17 00:57:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b21f710000000002f02f567
+2026-12-17 00:57:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b22607e000000002c038503
+2026-12-17 00:57:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b220102000000002c0254e0
+2026-12-17 00:57:45 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b21f76500000000320012d3
+2026-12-17 00:57:45 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b210902000000000902fe68
+2026-12-17 00:57:45 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b210902000000000902fe68 all comments, current_comment_cursor: 
+2026-12-17 00:57:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b210902000000000902fe68, comment_id: 6b211761000000003400f3cb
+2026-12-17 00:57:47 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20e922000000000202eac0
+2026-12-17 00:57:47 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20e922000000000202eac0 all comments, current_comment_cursor: 
+2026-12-17 00:57:48 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20e1ec000000001203c5de
+2026-12-17 00:57:48 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20e1ec000000001203c5de all comments, current_comment_cursor: 
+2026-12-17 00:57:49 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a32af000000001b029443
+2026-12-17 00:57:49 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a32af000000001b029443 all comments, current_comment_cursor: 
+2026-12-17 00:57:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1aa892000000002701fb0c
+2026-12-17 00:57:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b20fe18000000002d002e87
+2026-12-17 00:57:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1a4435000000003b004ac2
+2026-12-17 00:57:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1a34fd000000002c013816
+2026-12-17 00:57:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1ab1b7000000002c0029b6
+2026-12-17 00:57:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b226740000000002c010e57
+2026-12-17 00:57:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b2256ea000000002c0022fc
+2026-12-17 00:57:52 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20de230000000009019f68
+2026-12-17 00:57:52 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20de230000000009019f68 all comments, current_comment_cursor: 
+2026-12-17 00:57:53 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20dd35000000002501c116
+2026-12-17 00:57:53 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20dd35000000002501c116 all comments, current_comment_cursor: 
+2026-12-17 00:57:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b22ae84000000003401a054
+2026-12-17 00:57:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2105e8000000002c0214e7
+2026-12-17 00:57:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2266710000000034004761
+2026-12-17 00:57:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2254b1000000002c01121c
+2026-12-17 00:57:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b224d5a000000002f02dff2
+2026-12-17 00:57:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2248bb000000002c023ff0
+2026-12-17 00:57:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b223d9b0000000034018345
+2026-12-17 00:57:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b22ae8f000000003a03282c
+2026-12-17 00:57:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20de75000000001702b0e2
+2026-12-17 00:57:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20e2c20000000033006b96
+2026-12-17 01:05:20 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: xhs-note, title: title
+2026-12-17 01:05:20 | INFO     | __init__.py:update_douyin_aweme:59                           - [store.douyin.update_douyin_aweme] douyin aweme, id: dy-aweme, title: title
+2026-12-17 01:05:20 | INFO     | __init__.py:update_kuaishou_video:58                         - [store.kuaishou.update_kuaishou_video] kuaishou video, id: ks-video, title: title
+2026-12-17 01:05:20 | INFO     | __init__.py:update_bilibili_video:37                         - [store.bilibili.update_bilibili_video] bilibili bvid: BV100, title:title
+2026-12-17 01:05:20 | INFO     | __init__.py:update_weibo_note:37                             - [store.weibo.update_weibo_note] weibo note id:wb-note, title:content ...
+2026-12-17 01:05:20 | INFO     | __init__.py:update_tieba_note:54                             - [store.tieba.update_tieba_note] tieba note_id: tb-note, note_title: title
+2026-12-17 01:05:20 | INFO     | __init__.py:update_zhihu_content:55                          - [store.zhihu.update_zhihu_content] content id: zh-content content type: answer content desc:  
+2026-12-17 01:05:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: xhs-note, comment_id: xhs-comment
+2026-12-17 01:05:20 | INFO     | __init__.py:update_dy_aweme_comment:97                       - [store.douyin.update_dy_aweme_comment] douyin aweme comment, aweme_id: dy-aweme, comment_id: dy-comment
+2026-12-17 01:05:20 | INFO     | __init__.py:update_ks_video_comment:86                       - [store.kuaishou.update_ks_video_comment] kuaishou video comment, video_id: ks-video, comment_id: ks-comment
+2026-12-17 01:05:20 | INFO     | __init__.py:update_bilibili_video_comment:58                 - [store.bilibili.update_bilibili_video_comment] Bilibili video comment: bili-comment, content: comment
+2026-12-17 01:05:20 | INFO     | __init__.py:update_weibo_note_comment:54                     - [store.weibo.update_weibo_note_comment] Weibo note comment: wb-comment, content: comment ...
+2026-12-17 01:05:20 | INFO     | __init__.py:update_tieba_note_comment:87                     - [store.tieba.update_tieba_note_comment] tieba note id: tb-note comment:comment
+2026-12-17 01:05:20 | INFO     | __init__.py:update_zhihu_content_comment:91                  - [store.zhihu.update_zhihu_note_comment] zhihu content comment:{'comment_id': 'zh-comment', 'parent_comment_id': '', 'content': 'comment', 'publish_time': 1, 'sub_comment_count': 0, 'like_count': 0, 'dislike_count': 0, 'content_id': 'zh-content', 'content_type': 'answer', 'creator_hash': 'b0d05a46eb3cdbcf', 'user_nickname': 'P***K', 'last_modify_ts': 1797440720497}
+2026-12-17 01:05:20 | WARNING  | db.py:_ensure_sqlite_creator_tables_compatibility:705        - [ensure_privacy_schema_compatibility] legacy creator table xhs_creator is preserved; new privacy schema no longer creates creator profile tables
+2026-12-17 01:05:20 | INFO     | db.py:_ensure_privacy_table_compatibility:541                - [ensure_privacy_schema_compatibility] added xhs_creator.creator_hash
+2026-12-17 01:05:20 | INFO     | db.py:_backfill_creator_hash:599                             - [ensure_privacy_schema_compatibility] backfilled 1 xhs_creator.creator_hash values
+2026-12-17 01:05:20 | INFO     | db.py:_mask_existing_nicknames:639                           - [ensure_privacy_schema_compatibility] masked 1 xhs_creator.nickname values
+2026-12-17 01:05:20 | INFO     | db.py:_scrub_legacy_privacy_columns:676                      - [ensure_privacy_schema_compatibility] scrubbed 1 xhs_creator.user_id values
+2026-12-17 01:05:20 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_creator.avatar values
+2026-12-17 01:05:20 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_creator.ip_location values
+2026-12-17 01:05:20 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_creator still has legacy privacy columns avatar,ip_location,user_id; values are scrubbed and columns are preserved for compatibility
+2026-12-17 01:05:20 | INFO     | db.py:_ensure_privacy_table_compatibility:541                - [ensure_privacy_schema_compatibility] added xhs_note.creator_hash
+2026-12-17 01:05:20 | INFO     | db.py:_backfill_creator_hash:599                             - [ensure_privacy_schema_compatibility] backfilled 1 xhs_note.creator_hash values
+2026-12-17 01:05:20 | INFO     | db.py:_scrub_legacy_privacy_columns:693                      - [ensure_privacy_schema_compatibility] cleared 1 xhs_note.avatar values
+2026-12-17 01:05:20 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_note still has legacy privacy columns avatar; values are scrubbed and columns are preserved for compatibility
+2026-12-17 01:05:20 | WARNING  | db.py:_ensure_sqlite_creator_tables_compatibility:705        - [ensure_privacy_schema_compatibility] legacy creator table xhs_creator is preserved; new privacy schema no longer creates creator profile tables
+2026-12-17 01:05:20 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_creator still has legacy privacy columns avatar,ip_location,user_id; values are scrubbed and columns are preserved for compatibility
+2026-12-17 01:05:20 | INFO     | db.py:_ensure_privacy_table_compatibility:558                - [ensure_privacy_schema_compatibility] table xhs_note still has legacy privacy columns avatar; values are scrubbed and columns are preserved for compatibility
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.sec_uid
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_uid
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_unique_id
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.creator_avatar
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme.ip_label
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.sec_uid
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_uid
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_unique_id
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.creator_avatar
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added douyin_aweme_comment.ip_label
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.user_id
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.creator_avatar
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note.ip_location
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.user_id
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.creator_avatar
+2026-12-17 01:05:20 | INFO     | db.py:ensure_analysis_extra_columns_compatibility:454        - [ensure_analysis_extra_columns_compatibility] added xhs_note_comment.ip_location
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 测试词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 测试词, page: 1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 测试词, page: 2
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=测试词 finished, data_found=True, error=False, status=1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 坏词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 1
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:259                                 - [SearchHandler.search] Search notes error: 模拟接口异常
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:263                                 - ------------------------------------------记录当前爬取的关键词和页码------------------------------------------
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:270                                 - ------------------------------------------记录当前爬取的关键词和页码---------------------------------------------------
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:274                                 - [SearchHandler.search] 已记录失败关键词和页码，下次断点续爬会优先重试
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=坏词 finished, data_found=False, error=True, status=-2
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 好词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 2
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=好词 finished, data_found=True, error=False, status=1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 坏词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 1
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:259                                 - [SearchHandler.search] Search notes error: 模拟接口异常
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:263                                 - ------------------------------------------记录当前爬取的关键词和页码------------------------------------------
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 01:05:20 | ERROR    | search_handler.py:search:267                                 - [SearchHandler.search] Current keyword: 坏词, page: 1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:270                                 - ------------------------------------------记录当前爬取的关键词和页码---------------------------------------------------
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:274                                 - [SearchHandler.search] 已记录失败关键词和页码，下次断点续爬会优先重试
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=坏词 finished, data_found=False, error=True, status=-2
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 好词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 2
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=好词 finished, data_found=True, error=False, status=1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:120                                 - [SearchHandler.search] Load lastest checkpoint: xhs_search_test
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 坏词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 坏词, page: 2
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=坏词 finished, data_found=True, error=False, status=1
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 好词
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 好词, page: 3
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:20
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:253                                 - No more content!
+2026-12-17 01:05:20 | WARNING  | __init__.py:update_keyword_status:234                        - [keywords] KEYWORD_SOURCE=DATABASE 但数据库未初始化，跳过关键词状态更新
+2026-12-17 01:05:20 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=好词 finished, data_found=True, error=False, status=1

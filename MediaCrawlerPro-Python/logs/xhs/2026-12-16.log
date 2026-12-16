@@ -1,0 +1,870 @@
+2026-12-16 20:37:52 | INFO     | db.py:init_db:52                                             - [init_db] start init mediacrawler db connect object, DB_TYPE=mysql
+2026-12-16 20:37:52 | INFO     | db.py:init_table_schema:91                                   - [init_table_schema] begin init db table schema, DB_TYPE=mysql ...
+2026-12-16 20:37:52 | INFO     | db.py:init_table_schema:104                                  - [init_table_schema] db table schema already init, skip init table schema
+2026-12-16 20:37:55 | INFO     | db.py:init_db:65                                             - [init_db] end init mediacrawler db connect object
+2026-12-16 20:37:55 | INFO     | core.py:async_initialize:88                                  - [XiaoHongShuCrawler.async_initialize] Begin async initialize
+2026-12-16 20:37:55 | INFO     | pool.py:load_accounts_from_mysql:101                         - [AccountPoolManager.load_accounts_from_mysql] load account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-16 20:37:55 | INFO     | pool.py:load_accounts_from_mysql:104                         - [AccountPoolManager.load_accounts_from_mysql] all account load success
+2026-12-16 20:37:55 | INFO     | client.py:update_account_info:103                            - [XiaoHongShuClient.update_account_info] try to get a new account
+2026-12-16 20:37:55 | INFO     | pool.py:get_active_account:211                               - [AccountPoolManager.get_active_account] get active account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-16 20:37:55 | INFO     | sign_client.py:pong_sign_server:184                          - [XhsSignClient.pong_sign_server] test xhs sign server is alive
+2026-12-16 20:37:55 | INFO     | sign_client.py:pong_sign_server:186                          - [XhsSignClient.pong_sign_server] xhs sign server is alive
+2026-12-16 20:37:55 | INFO     | client.py:pong:342                                           - [XiaoHongShuClient.pong] Begin to check account: lizhihu login state...
+2026-12-16 20:37:55 | INFO     | client.py:pong:356                                           - [XiaoHongShuClient.pong] Login state result: True
+2026-12-16 20:37:55 | INFO     | creator_handler.py:get_creators_and_notes:79                 - [CreatorHandler.get_creators_and_notes] Begin get xiaohongshu creators
+2026-12-16 20:37:55 | INFO     | db.py:close:72                                               - [close] close mediacrawler db connection
+2026-12-16 20:38:36 | INFO     | db.py:init_db:52                                             - [init_db] start init mediacrawler db connect object, DB_TYPE=mysql
+2026-12-16 20:38:36 | INFO     | db.py:init_table_schema:91                                   - [init_table_schema] begin init db table schema, DB_TYPE=mysql ...
+2026-12-16 20:38:36 | INFO     | db.py:init_table_schema:104                                  - [init_table_schema] db table schema already init, skip init table schema
+2026-12-16 20:38:39 | INFO     | db.py:init_db:65                                             - [init_db] end init mediacrawler db connect object
+2026-12-16 20:38:39 | INFO     | main.py:main:109                                             - [main] KEYWORD_SOURCE=DATABASE，使用 keywords 表作为关键词来源
+2026-12-16 20:38:39 | INFO     | main.py:main:110                                             - [main] SEARCH_FILTER=DATABASE
+2026-12-16 20:38:39 | INFO     | main.py:main:117                                             - [main] 已从数据库加载 3 个关键词: ['北京家教', '上海家教', '广东家教']
+2026-12-16 20:38:39 | INFO     | core.py:async_initialize:88                                  - [XiaoHongShuCrawler.async_initialize] Begin async initialize
+2026-12-16 20:38:39 | INFO     | pool.py:load_accounts_from_mysql:101                         - [AccountPoolManager.load_accounts_from_mysql] load account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-16 20:38:39 | INFO     | pool.py:load_accounts_from_mysql:104                         - [AccountPoolManager.load_accounts_from_mysql] all account load success
+2026-12-16 20:38:39 | INFO     | client.py:update_account_info:103                            - [XiaoHongShuClient.update_account_info] try to get a new account
+2026-12-16 20:38:39 | INFO     | pool.py:get_active_account:211                               - [AccountPoolManager.get_active_account] get active account AccountInfoModel(id=4, account_name='<redacted>', cookies='<redacted>', platform_name=xhs, status=0, invalid_timestamp=0)
+2026-12-16 20:38:39 | INFO     | sign_client.py:pong_sign_server:184                          - [XhsSignClient.pong_sign_server] test xhs sign server is alive
+2026-12-16 20:38:39 | INFO     | sign_client.py:pong_sign_server:186                          - [XhsSignClient.pong_sign_server] xhs sign server is alive
+2026-12-16 20:38:39 | INFO     | client.py:pong:342                                           - [XiaoHongShuClient.pong] Begin to check account: lizhihu login state...
+2026-12-16 20:38:39 | INFO     | client.py:pong:356                                           - [XiaoHongShuClient.pong] Login state result: True
+2026-12-16 20:38:39 | INFO     | search_handler.py:search:91                                  - [SearchHandler.search] Begin search xiaohongshu keywords
+2026-12-16 20:38:39 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 北京家教
+2026-12-16 20:38:39 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 北京家教, page: 1
+2026-12-16 20:38:40 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:38:40 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b227fdb00000000280203b0, title: 叔叔阿姨你们好，需要找家教吗
+2026-12-16 20:38:42 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2273d00000000013008473, title: 通州九棵树、万达附近都可以
+2026-12-16 20:38:43 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bd0950000000004019a60, title: 北京师范大学在讀，🌳和🦅都擅长，中介勿扰#大学生带孩子[话题
+2026-12-16 20:38:44 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22274e000000001b02ab02, title: 我是中国农业大学的在讀女大学生
+2026-12-16 20:38:45 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b21f415000000000401b8ff, title: 北师大本硕 上门体育家教
+2026-12-16 20:38:46 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20e922000000000202eac0, title: 北京的叔叔阿姨你们好
+2026-12-16 20:38:48 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a32af000000001b029443, title: 坐标北京 真的有家长吗
+2026-12-16 20:38:49 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20dd35000000002501c116, title: 北京西城区找家庭陪伴师，男孩，目前上一年级，需要培养学习习惯
+2026-12-16 20:38:50 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20dc160000000026010dd7, title: 北京的叔叔阿姨好，我是北京大学的在讀女生
+2026-12-16 20:38:52 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fbadf0000000015026c92, title: 有没有人要兼职
+2026-12-16 20:38:53 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1f962f000000002a00d5d5, title: 我是中国农业大学的在讀女大学生，耐心负责
+2026-12-16 20:38:54 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1f95a400000000280130f9, title: 我是北京师范大学的在讀女生
+2026-12-16 20:38:55 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1f91b4000000000b007d11, title: 我是清华大学的在讀大三男生
+2026-12-16 20:38:57 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1f86a7000000000401b35d, title: 北京的叔叔阿姨好，我是北师大在校女大学生
+2026-12-16 20:38:58 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1e6057000000000d00624b, title: #北京[话题]# #北京同城[话题]# #当代大学生现状[话
+2026-12-16 20:38:59 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cf96f000000000d004ce6, title: 北京的叔叔阿姨好，我是北师大的在读女生
+2026-12-16 20:39:00 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1ce3de000000002503bc36, title: 北京一对一❗️码住
+2026-12-16 20:39:02 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cda5e000000000c00e95d, title: 我是中国农业大学的在讀女大学生
+2026-12-16 20:39:03 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cd2cd000000000f033675, title: 我是北京大学的在讀女大学生
+2026-12-16 20:39:04 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cbd490000000029011552, title: 朝阳双井找个可以陪孩子写作业的人
+2026-12-16 20:39:05 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b227fdb00000000280203b0', '6b2273d00000000013008473', '6b1bd0950000000004019a60', '6b22274e000000001b02ab02', '6b21f415000000000401b8ff', '6b20e922000000000202eac0', '6b1a32af000000001b029443', '6b20dd35000000002501c116', '6b20dc160000000026010dd7', '6b1fbadf0000000015026c92', '6b1f962f000000002a00d5d5', '6b1f95a400000000280130f9', '6b1f91b4000000000b007d11', '6b1f86a7000000000401b35d', '6b1e6057000000000d00624b', '6b1cf96f000000000d004ce6', '6b1ce3de000000002503bc36', '6b1cda5e000000000c00e95d', '6b1cd2cd000000000f033675', '6b1cbd490000000029011552']
+2026-12-16 20:39:05 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b227fdb00000000280203b0
+2026-12-16 20:39:05 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b227fdb00000000280203b0 all comments, current_comment_cursor: 
+2026-12-16 20:39:06 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2273d00000000013008473
+2026-12-16 20:39:06 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2273d00000000013008473 all comments, current_comment_cursor: 
+2026-12-16 20:39:08 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bd0950000000004019a60
+2026-12-16 20:39:08 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bd0950000000004019a60 all comments, current_comment_cursor: 
+2026-12-16 20:39:09 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22274e000000001b02ab02
+2026-12-16 20:39:09 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22274e000000001b02ab02 all comments, current_comment_cursor: 
+2026-12-16 20:39:10 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b21f415000000000401b8ff
+2026-12-16 20:39:10 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b21f415000000000401b8ff all comments, current_comment_cursor: 
+2026-12-16 20:39:10 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b21f710000000002f02f567
+2026-12-16 20:39:10 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b22607e000000002c038503
+2026-12-16 20:39:10 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b220102000000002c0254e0
+2026-12-16 20:39:11 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f415000000000401b8ff, comment_id: 6b21f76500000000320012d3
+2026-12-16 20:39:11 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20e922000000000202eac0
+2026-12-16 20:39:11 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20e922000000000202eac0 all comments, current_comment_cursor: 
+2026-12-16 20:39:13 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a32af000000001b029443
+2026-12-16 20:39:13 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a32af000000001b029443 all comments, current_comment_cursor: 
+2026-12-16 20:39:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1aa892000000002701fb0c
+2026-12-16 20:39:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b20fe18000000002d002e87
+2026-12-16 20:39:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1a4435000000003b004ac2
+2026-12-16 20:39:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1a34fd000000002c013816
+2026-12-16 20:39:14 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b1ab1b7000000002c0029b6
+2026-12-16 20:39:14 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b226740000000002c010e57
+2026-12-16 20:39:14 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a32af000000001b029443, comment_id: 6b2256ea000000002c0022fc
+2026-12-16 20:39:15 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20dd35000000002501c116
+2026-12-16 20:39:15 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20dd35000000002501c116 all comments, current_comment_cursor: 
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2105e8000000002c0214e7
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2254b1000000002c01121c
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2266710000000034004761
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b224d5a000000002f02dff2
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2248bb000000002c023ff0
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b223d9b0000000034018345
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b223b2e000000003a0324ce
+2026-12-16 20:39:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2236e5000000002c003f32
+2026-12-16 20:39:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2109db000000003400a793
+2026-12-16 20:39:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b210a37000000002c023c1c
+2026-12-16 20:39:18 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20de75000000001702b0e2
+2026-12-16 20:39:19 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20e2c20000000033006b96
+2026-12-16 20:39:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b2233b5000000002c03913e
+2026-12-16 20:39:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b223344000000002c005661
+2026-12-16 20:39:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b223253000000002f02e336
+2026-12-16 20:39:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b222f92000000002c022285
+2026-12-16 20:39:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b210a1f000000002c02375d
+2026-12-16 20:39:21 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20f2ac000000002c006424
+2026-12-16 20:39:22 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20e845000000002c001a92
+2026-12-16 20:39:22 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20dd35000000002501c116, comment_id: 6b20dd70000000002c001510
+2026-12-16 20:39:23 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20dc160000000026010dd7
+2026-12-16 20:39:23 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20dc160000000026010dd7 all comments, current_comment_cursor: 
+2026-12-16 20:39:24 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fbadf0000000015026c92
+2026-12-16 20:39:24 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fbadf0000000015026c92 all comments, current_comment_cursor: 
+2026-12-16 20:39:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b21f379000000001702baf5
+2026-12-16 20:39:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b220d7a000000002c0064b9
+2026-12-16 20:39:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b20b860000000002c027f88
+2026-12-16 20:39:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b209f9a000000002c005f75
+2026-12-16 20:39:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b20046a000000002c00757f
+2026-12-16 20:39:25 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b220d4e000000003000275e
+2026-12-16 20:39:25 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fbadf0000000015026c92, comment_id: 6b209fa2000000002c026987
+2026-12-16 20:39:26 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1f962f000000002a00d5d5
+2026-12-16 20:39:26 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1f962f000000002a00d5d5 all comments, current_comment_cursor: 
+2026-12-16 20:39:27 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1f95a400000000280130f9
+2026-12-16 20:39:27 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1f95a400000000280130f9 all comments, current_comment_cursor: 
+2026-12-16 20:39:28 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1f91b4000000000b007d11
+2026-12-16 20:39:28 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1f91b4000000000b007d11 all comments, current_comment_cursor: 
+2026-12-16 20:39:28 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f91b4000000000b007d11, comment_id: 6b1ffb140000000032003001
+2026-12-16 20:39:29 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1f86a7000000000401b35d
+2026-12-16 20:39:29 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1f86a7000000000401b35d all comments, current_comment_cursor: 
+2026-12-16 20:39:30 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f86a7000000000401b35d, comment_id: 6b21f73e0000000033004d11
+2026-12-16 20:39:31 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1e6057000000000d00624b
+2026-12-16 20:39:31 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1e6057000000000d00624b all comments, current_comment_cursor: 
+2026-12-16 20:39:31 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1e6057000000000d00624b, comment_id: 6b1e61f20000000030002540
+2026-12-16 20:39:32 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1e6057000000000d00624b, comment_id: 6b1e6263000000003300585b
+2026-12-16 20:39:32 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cf96f000000000d004ce6
+2026-12-16 20:39:32 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cf96f000000000d004ce6 all comments, current_comment_cursor: 
+2026-12-16 20:39:32 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cf96f000000000d004ce6, comment_id: 6b1e2b84000000002c000b48
+2026-12-16 20:39:33 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1ce3de000000002503bc36
+2026-12-16 20:39:33 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1ce3de000000002503bc36 all comments, current_comment_cursor: 
+2026-12-16 20:39:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1ce3de000000002503bc36, comment_id: 6b2077c200000000340043a3
+2026-12-16 20:39:35 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cda5e000000000c00e95d
+2026-12-16 20:39:35 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cda5e000000000c00e95d all comments, current_comment_cursor: 
+2026-12-16 20:39:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cda5e000000000c00e95d, comment_id: 6b1cfd37000000003400dfd3
+2026-12-16 20:39:36 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cd2cd000000000f033675
+2026-12-16 20:39:36 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cd2cd000000000f033675 all comments, current_comment_cursor: 
+2026-12-16 20:39:37 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cbd490000000029011552
+2026-12-16 20:39:37 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cbd490000000029011552 all comments, current_comment_cursor: 
+2026-12-16 20:39:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b213565000000003a03071e
+2026-12-16 20:39:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b20be1800000000340161e4
+2026-12-16 20:39:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b224e91000000003a033b11
+2026-12-16 20:39:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1e4ee5000000002c012a01
+2026-12-16 20:39:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b21f85a000000003b007e46
+2026-12-16 20:39:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b21f5f50000000005034578
+2026-12-16 20:39:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1da1e800000000340096a6
+2026-12-16 20:39:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b21eeed000000003400e462
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b215a79000000002c032e66
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1eadff000000002f02f667
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1f73b3000000001702bedc
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b20ebde000000002c03b12f
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1fa2bd000000002d000730
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b20a787000000002c03b609
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b20008f000000002c031deb
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1d38cd000000002c024a21
+2026-12-16 20:39:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b207d2e0000000034014b1e
+2026-12-16 20:39:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1d3cc0000000003400b693
+2026-12-16 20:39:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1fe8f9000000002c0135fe
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1d18bc0000000034015484
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1e464800000000340153b1
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1ccdb8000000002d001dfd
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cef23000000003a031693
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1ce343000000001702886d
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cf427000000002c000b0d
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cf40a000000001702b111
+2026-12-16 20:39:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc4e6000000002f02d793
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc2fd00000000340161bf
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1d586a00000000170298f7
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1ce8b7000000003400503a
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc6d0000000002c02624a
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cd1c9000000003401579b
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc1e0000000003a032689
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc134000000002c038005
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc0f900000000170299f2
+2026-12-16 20:39:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cbeb7000000003a032604
+2026-12-16 20:39:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1eae090000000005036212
+2026-12-16 20:39:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1cc534000000002c013c69
+2026-12-16 20:39:45 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbd490000000029011552, comment_id: 6b1d7d2d000000003400c279
+2026-12-16 20:39:47 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 北京家教, page: 2
+2026-12-16 20:39:47 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:39:47 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1cda5e000000000c00e95d is already crawled, skip
+2026-12-16 20:39:47 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1cd2cd000000000f033675 is already crawled, skip
+2026-12-16 20:39:47 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1cbd490000000029011552 is already crawled, skip
+2026-12-16 20:39:48 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1b80da000000000c00f7a6, title: 北京的叔叔阿姨好，我是北外的在讀女大学生
+2026-12-16 20:39:49 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1b7666000000001203882d, title: 求各种家教
+2026-12-16 20:39:50 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a8f33000000000f028cf4, title: 北京家长不容错过，一小时100多！
+2026-12-16 20:39:51 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a936a000000000a03de86, title: 找英语语文好的大学生寒假带孩子学玩
+2026-12-16 20:39:53 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b21f918000000002601283f, title: 山东德州姑娘｜在北京做家教，认真找结婚对象
+2026-12-16 20:39:54 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1facec0000000006027ad0, title: 课程太闲找活干
+2026-12-16 20:39:55 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1f5345000000001100f351, title: 种草贴
+2026-12-16 20:39:56 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cbec60000000012038e15, title: 海淀当妈给孩子找学习陪伴日常
+2026-12-16 20:39:58 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a481b000000000d032c8c, title: 
+2026-12-16 20:39:59 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a150f0000000015027d09, title: 北理工在读生值得去做家教？真的很迷茫
+2026-12-16 20:40:00 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20a1aa0000000013004b29, title: 找晚上陪写作业的老师，在校大学生优先
+2026-12-16 20:40:01 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa843000000001b02a92e, title: 坐标南京
+我是南大的
+大二在du
+登门，伴讀
+喜欢小朋友
+周
+2026-12-16 20:40:03 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa55f0000000029010f76, title: 坐标 广州
+我是广州大学的
+想登🚪伴读
+80/h
+认真负责 
+2026-12-16 20:40:04 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa1d900000000090182f0, title: 坐标广州
+我是华南师范大学的
+时间充沛 有方法有技巧
+性格开
+2026-12-16 20:40:05 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1f971300000000130086aa, title: 我在西安
+2026-12-16 20:40:07 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1e1d640000000013005321, title: 我是西交大的，擅长数和英，目前四六已过，时间充裕🉑带小盆友，
+2026-12-16 20:40:08 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1d0c5e000000000d0051a6, title: 广州的叔叔阿姨好，我是华师大三学生，已过四六级，时间比较充裕
+2026-12-16 20:40:09 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b1cda5e000000000c00e95d', '6b1cd2cd000000000f033675', '6b1cbd490000000029011552', '6b1b80da000000000c00f7a6', '6b1b7666000000001203882d', '6b1a8f33000000000f028cf4', '6b1a936a000000000a03de86', '6b21f918000000002601283f', '6b1facec0000000006027ad0', '6b1f5345000000001100f351', '6b1cbec60000000012038e15', '6b1a481b000000000d032c8c', '6b1a150f0000000015027d09', '6b20a1aa0000000013004b29', '6b1fa843000000001b02a92e', '6b1fa55f0000000029010f76', '6b1fa1d900000000090182f0', '6b1f971300000000130086aa', '6b1e1d640000000013005321', '6b1d0c5e000000000d0051a6']
+2026-12-16 20:40:09 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1cda5e000000000c00e95d is already crawled comments, skip
+2026-12-16 20:40:09 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1cd2cd000000000f033675 is already crawled comments, skip
+2026-12-16 20:40:09 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1cbd490000000029011552 is already crawled comments, skip
+2026-12-16 20:40:09 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1b80da000000000c00f7a6
+2026-12-16 20:40:09 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1b80da000000000c00f7a6 all comments, current_comment_cursor: 
+2026-12-16 20:40:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b80da000000000c00f7a6, comment_id: 6b1d21c200000000340140ca
+2026-12-16 20:40:10 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1b7666000000001203882d
+2026-12-16 20:40:10 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1b7666000000001203882d all comments, current_comment_cursor: 
+2026-12-16 20:40:10 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1b7c8c00000000300038ca
+2026-12-16 20:40:10 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b224377000000002c0317c8
+2026-12-16 20:40:11 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1cfc04000000000801a3bc
+2026-12-16 20:40:11 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1c04f100000000050357e2
+2026-12-16 20:40:11 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1b786b000000002d002d41
+2026-12-16 20:40:12 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1bb215000000002c03a813
+2026-12-16 20:40:12 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1bb2f6000000002c00796f
+2026-12-16 20:40:12 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b1bb308000000002c039236
+2026-12-16 20:40:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b7666000000001203882d, comment_id: 6b2243940000000032002e72
+2026-12-16 20:40:13 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a8f33000000000f028cf4
+2026-12-16 20:40:13 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a8f33000000000f028cf4 all comments, current_comment_cursor: 
+2026-12-16 20:40:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a8f33000000000f028cf4, comment_id: 6b1ac4a2000000003a0332f4
+2026-12-16 20:40:13 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a8f33000000000f028cf4, comment_id: 6b1b3159000000002f02dc4a
+2026-12-16 20:40:15 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a936a000000000a03de86
+2026-12-16 20:40:15 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a936a000000000a03de86 all comments, current_comment_cursor: 
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1a93ed000000003b007eab
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1d2b6b000000002d0006a7
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1a965a0000000030003c32
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1d515e000000002f02f4b0
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1e4677000000003401836a
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1e4ac60000000034011e48
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1efead000000003401a782
+2026-12-16 20:40:15 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a936a000000000a03de86, comment_id: 6b1a93f3000000003a030c4e
+2026-12-16 20:40:16 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b21f918000000002601283f
+2026-12-16 20:40:16 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b21f918000000002601283f all comments, current_comment_cursor: 
+2026-12-16 20:40:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b224c1c0000000034013f7b
+2026-12-16 20:40:16 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b22017e000000002d00385d
+2026-12-16 20:40:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b2216990000000034015230
+2026-12-16 20:40:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b227b0a000000002c002704
+2026-12-16 20:40:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b2272580000000032001ef0
+2026-12-16 20:40:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b220e45000000003400e6d0
+2026-12-16 20:40:17 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b22721d000000002c0015a8
+2026-12-16 20:40:18 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b224c97000000002c016566
+2026-12-16 20:40:18 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b224d510000000030003ab5
+2026-12-16 20:40:18 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b224e48000000002c01702a
+2026-12-16 20:40:18 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b22558d000000002c0260df
+2026-12-16 20:40:18 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b225466000000002c0306cf
+2026-12-16 20:40:19 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b2208d90000000005034f12
+2026-12-16 20:40:20 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b220c31000000002c006f88
+2026-12-16 20:40:21 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b2203100000000005035a4b
+2026-12-16 20:40:22 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b22185a000000002c00762d
+2026-12-16 20:40:23 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b21f918000000002601283f, comment_id: 6b2272a10000000005037165
+2026-12-16 20:40:23 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1facec0000000006027ad0
+2026-12-16 20:40:23 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1facec0000000006027ad0 all comments, current_comment_cursor: 
+2026-12-16 20:40:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1facec0000000006027ad0, comment_id: 6b20a443000000002f02c50e
+2026-12-16 20:40:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1facec0000000006027ad0, comment_id: 6b202b640000000034016fe2
+2026-12-16 20:40:24 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1facec0000000006027ad0, comment_id: 6b1fd9d80000000017029410
+2026-12-16 20:40:25 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1facec0000000006027ad0, comment_id: 6b2006d2000000002c0220b2
+2026-12-16 20:40:25 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1f5345000000001100f351
+2026-12-16 20:40:25 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1f5345000000001100f351 all comments, current_comment_cursor: 
+2026-12-16 20:40:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f577a000000002c015974
+2026-12-16 20:40:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f55a0000000003a033e22
+2026-12-16 20:40:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f57860000000032002dc4
+2026-12-16 20:40:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f972b000000002c020bc4
+2026-12-16 20:40:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f98c9000000002f02e2d4
+2026-12-16 20:40:28 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20153b000000002c026856
+2026-12-16 20:40:29 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b201547000000002c00612b
+2026-12-16 20:40:29 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b2015940000000005036106
+2026-12-16 20:40:29 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20cc78000000002c03b83a
+2026-12-16 20:40:29 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f59e4000000002c017879
+2026-12-16 20:40:29 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f5c65000000002c00607e
+2026-12-16 20:40:30 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20159b000000002c02743c
+2026-12-16 20:40:30 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b209261000000002c0145ca
+2026-12-16 20:40:32 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b214287000000003401a228
+2026-12-16 20:40:32 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b208cd800000000050344fb
+2026-12-16 20:40:32 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20df0f000000002c022dbb
+2026-12-16 20:40:33 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f6a8e0000000005034812
+2026-12-16 20:40:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20e85e000000003200284a
+2026-12-16 20:40:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20e890000000002c002912
+2026-12-16 20:40:34 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20e8e4000000002c032ac4
+2026-12-16 20:40:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f580e0000000005035561
+2026-12-16 20:40:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b209279000000002c039d99
+2026-12-16 20:40:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20b08a000000000503651a
+2026-12-16 20:40:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20158a000000002c02723b
+2026-12-16 20:40:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20e38200000000330046e3
+2026-12-16 20:40:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f5a03000000003401242f
+2026-12-16 20:40:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b2085710000000030003acf
+2026-12-16 20:40:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f5a83000000002c0151dc
+2026-12-16 20:40:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f5ab6000000003401a172
+2026-12-16 20:40:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20152b000000000503542b
+2026-12-16 20:40:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f86d4000000002c00448e
+2026-12-16 20:40:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1fbef6000000002c001a1d
+2026-12-16 20:40:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f6e2f000000002c039b4d
+2026-12-16 20:40:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b209093000000003b00573e
+2026-12-16 20:40:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1fb486000000002c01735d
+2026-12-16 20:40:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1f71110000000005035769
+2026-12-16 20:40:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b1fc124000000002f02f416
+2026-12-16 20:40:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1f5345000000001100f351, comment_id: 6b20ed5300000000300010f1
+2026-12-16 20:40:42 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cbec60000000012038e15
+2026-12-16 20:40:42 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cbec60000000012038e15 all comments, current_comment_cursor: 
+2026-12-16 20:40:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbec60000000012038e15, comment_id: 6b1d21400000000034018a03
+2026-12-16 20:40:44 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a481b000000000d032c8c
+2026-12-16 20:40:44 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a481b000000000d032c8c all comments, current_comment_cursor: 
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a4b01000000002c024610
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f82d60000000034005a4f
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b2282af000000002c002f42
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a54d200000000300016ed
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1e6bd5000000002c0129ed
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b22544a000000002c001618
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1e3f0d000000002c017b6f
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b2243d2000000002f02c51b
+2026-12-16 20:40:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b21f1c100000000340103f1
+2026-12-16 20:40:45 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1b544e000000002c0115cc
+2026-12-16 20:40:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1ca2b6000000002c02784a
+2026-12-16 20:40:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1cbf6e000000002c001647
+2026-12-16 20:40:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1cbf860000000030000933
+2026-12-16 20:40:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b220f12000000002c0013ad
+2026-12-16 20:40:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f85e3000000002c0214b7
+2026-12-16 20:40:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1ffd26000000003b0040d7
+2026-12-16 20:40:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b200cba000000002c032bea
+2026-12-16 20:40:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b20c7eb000000003400d8c0
+2026-12-16 20:40:48 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f858f000000002c01269f
+2026-12-16 20:40:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f9a87000000002c026bf7
+2026-12-16 20:40:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1fcdd0000000002c020f6f
+2026-12-16 20:40:50 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f8601000000002c0338ae
+2026-12-16 20:40:50 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f8672000000002c030d25
+2026-12-16 20:40:50 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f86b8000000002c023a7e
+2026-12-16 20:40:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f8606000000002c00128f
+2026-12-16 20:40:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f86d8000000003203d02d
+2026-12-16 20:40:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f8749000000002c021473
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1fa569000000003b007165
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b21d05f000000002c007252
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1fa774000000003a030387
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b213fd500000000170285a0
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b214d9b000000002c006116
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b2114cc000000002c0070aa
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1e68ea000000002701e101
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b20e0d0000000002c0325df
+2026-12-16 20:40:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1e9205000000002c00675f
+2026-12-16 20:40:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b20d17d0000000005034866
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1eadcd000000002c003b3d
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b20f4cb000000002c021489
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f6c19000000003400860a
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f57a50000000017028f1f
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b209cb4000000003b00625c
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1acb1d000000002d002e14
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b209ced000000002c001fb4
+2026-12-16 20:40:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1abe08000000002c0068e2
+2026-12-16 20:40:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b20119a0000000032002d70
+2026-12-16 20:40:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1ffec7000000002701eb9a
+2026-12-16 20:40:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1b79e9000000002c000d01
+2026-12-16 20:40:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1e121d000000002c0123eb
+2026-12-16 20:40:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1ca4b7000000002c027ab2
+2026-12-16 20:40:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1b6f77000000003401bbef
+2026-12-16 20:40:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b21fc2c0000000034011e99
+2026-12-16 20:40:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f92c300000000340046a2
+2026-12-16 20:40:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1f8cdc0000000034007580
+2026-12-16 20:40:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a7168000000003300648e
+2026-12-16 20:40:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a4e15000000002c0060b7
+2026-12-16 20:40:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a4df4000000003a03339a
+2026-12-16 20:40:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a4d350000000032001b16
+2026-12-16 20:40:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a4bae000000003400e046
+2026-12-16 20:40:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a481b000000000d032c8c, comment_id: 6b1a49f1000000002701e596
+2026-12-16 20:40:59 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a150f0000000015027d09
+2026-12-16 20:40:59 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a150f0000000015027d09 all comments, current_comment_cursor: 
+2026-12-16 20:40:59 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1a165d000000001702b912
+2026-12-16 20:41:00 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1bd025000000002c0156b2
+2026-12-16 20:41:00 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1bd198000000002c015d6d
+2026-12-16 20:41:00 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1bd2d7000000002c015af2
+2026-12-16 20:41:00 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1f9690000000002f02c49a
+2026-12-16 20:41:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1a1681000000002c027ed2
+2026-12-16 20:41:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1a17a5000000003401b264
+2026-12-16 20:41:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1f5e49000000002c039262
+2026-12-16 20:41:02 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1a1a31000000002c0250ae
+2026-12-16 20:41:02 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1bd03a000000002c015a6c
+2026-12-16 20:41:02 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1bd1b1000000002c006a9d
+2026-12-16 20:41:02 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1bafee000000002f02f508
+2026-12-16 20:41:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1beb2a0000000017029ebc
+2026-12-16 20:41:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a150f0000000015027d09, comment_id: 6b1cad13000000002f02c360
+2026-12-16 20:41:04 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20a1aa0000000013004b29
+2026-12-16 20:41:04 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20a1aa0000000013004b29 all comments, current_comment_cursor: 
+2026-12-16 20:41:05 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa843000000001b02a92e
+2026-12-16 20:41:05 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa843000000001b02a92e all comments, current_comment_cursor: 
+2026-12-16 20:41:06 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa55f0000000029010f76
+2026-12-16 20:41:06 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa55f0000000029010f76 all comments, current_comment_cursor: 
+2026-12-16 20:41:07 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa1d900000000090182f0
+2026-12-16 20:41:07 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa1d900000000090182f0 all comments, current_comment_cursor: 
+2026-12-16 20:41:08 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1f971300000000130086aa
+2026-12-16 20:41:08 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1f971300000000130086aa all comments, current_comment_cursor: 
+2026-12-16 20:41:10 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1e1d640000000013005321
+2026-12-16 20:41:10 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1e1d640000000013005321 all comments, current_comment_cursor: 
+2026-12-16 20:41:11 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1d0c5e000000000d0051a6
+2026-12-16 20:41:11 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1d0c5e000000000d0051a6 all comments, current_comment_cursor: 
+2026-12-16 20:41:13 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 北京家教, page: 3
+2026-12-16 20:41:14 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:41:14 | INFO     | search_handler.py:search:230                                 - [SearchHandler.search] Reached max notes count: 40
+2026-12-16 20:41:14 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=北京家教 finished, data_found=True, error=False, status=1
+2026-12-16 20:41:14 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 上海家教
+2026-12-16 20:41:14 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 上海家教, page: 1
+2026-12-16 20:41:14 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:41:14 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2273630000000026012c3e, title: 上海的叔叔阿姨你们好
+我是复旦大学在讀生
+#复旦大学[话题]
+2026-12-16 20:41:16 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bb87a000000000902e416, title: 坐标上海，复旦的可以吗？
+2026-12-16 20:41:17 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b226654000000001203bd15, title: 有上海的吗
+2026-12-16 20:41:18 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1b9abc0000000014020202, title: 坐标上海
+2026-12-16 20:41:19 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2107c6000000000e0003df, title: 坐标：上海
+2026-12-16 20:41:21 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bba46000000001b02a8e9, title: 坐标上海 灯🚪伴讀
+2026-12-16 20:41:22 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1e3fb8000000000f02ae4e, title: 坐标上海，我是复旦的
+2026-12-16 20:41:23 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20f7f1000000001203b869, title: 零基础学英语📖
+2026-12-16 20:41:25 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20e69600000000150277fc, title: 上海宝爸宝妈看过来👀
+寒假想安排上门陪伴的，可以先参考这份行
+2026-12-16 20:41:26 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20e2240000000009016bee, title: 上海的宝爸宝妈看过来👀
+寒假打算安排陪伴的，可以先参考行情，
+2026-12-16 20:41:27 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20b802000000000d032de9, title: 青浦情侣档陪学/家教
+2026-12-16 20:41:28 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fcc8f000000001003fc8c, title: 叔叔阿姨看看我呀，复旦也不可以吗？
+2026-12-16 20:41:30 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fbf1c000000000f031d48, title: 坐标上海 有需要的嘛
+#上海[话题]# #同济大学[话题]#
+2026-12-16 20:41:31 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fb842000000000902dbdd, title: 坐标上海，我是华师大的
+2026-12-16 20:41:32 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa13a0000000026013514, title: 我是华东师范大学的学生，数学系的，性格开朗，有方法，喜欢小盆
+2026-12-16 20:41:33 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa132000000000c00e4bb, title: 交大 性格好 认真负责 学生本人
+#上海交通大学[话题]# 
+2026-12-16 20:41:35 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1eb74b0000000028011880, title: 闵行莘庄，需找个靠谱的陪孩子写作业需要线下线下线下
+有没有找
+2026-12-16 20:41:36 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a7446000000000c00c361, title: 坐标上海，我是同济大学的
+2026-12-16 20:41:37 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cff13000000000901fd25, title: 上海的叔叔阿姨们你们好
+我是华东师范的，研二
+拿过数学竞赛一
+2026-12-16 20:41:38 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cbf90000000000f02b0d7, title: 曹路招陪学兼职｜杉达二工大女生看过来✨
+2026-12-16 20:41:40 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b2273630000000026012c3e', '6b1bb87a000000000902e416', '6b226654000000001203bd15', '6b1b9abc0000000014020202', '6b2107c6000000000e0003df', '6b1bba46000000001b02a8e9', '6b1e3fb8000000000f02ae4e', '6b20f7f1000000001203b869', '6b20e69600000000150277fc', '6b20e2240000000009016bee', '6b20b802000000000d032de9', '6b1fcc8f000000001003fc8c', '6b1fbf1c000000000f031d48', '6b1fb842000000000902dbdd', '6b1fa13a0000000026013514', '6b1fa132000000000c00e4bb', '6b1eb74b0000000028011880', '6b1a7446000000000c00c361', '6b1cff13000000000901fd25', '6b1cbf90000000000f02b0d7']
+2026-12-16 20:41:40 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2273630000000026012c3e
+2026-12-16 20:41:40 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2273630000000026012c3e all comments, current_comment_cursor: 
+2026-12-16 20:41:41 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bb87a000000000902e416
+2026-12-16 20:41:41 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bb87a000000000902e416 all comments, current_comment_cursor: 
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1e525b000000002c021b0a
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1e69570000000033004e68
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1bc01c000000002c0057dc
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b226f440000000030002c36
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b210e4e000000002c03a93e
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1bd3c9000000002c00529e
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1bd3c1000000002c005115
+2026-12-16 20:41:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1bbd62000000002f02daf1
+2026-12-16 20:41:42 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bb87a000000000902e416, comment_id: 6b1e52e1000000003000285a
+2026-12-16 20:41:43 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b226654000000001203bd15
+2026-12-16 20:41:43 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b226654000000001203bd15 all comments, current_comment_cursor: 
+2026-12-16 20:41:44 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1b9abc0000000014020202
+2026-12-16 20:41:44 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1b9abc0000000014020202 all comments, current_comment_cursor: 
+2026-12-16 20:41:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b21fef100000000340170ac
+2026-12-16 20:41:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b1b9ada000000002701d6fa
+2026-12-16 20:41:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b1b9ad5000000002701d63d
+2026-12-16 20:41:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b1dfbc50000000034019b1e
+2026-12-16 20:41:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b221a93000000002c005a55
+2026-12-16 20:41:45 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b221b53000000002701d85a
+2026-12-16 20:41:45 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9abc0000000014020202, comment_id: 6b221c77000000003401731b
+2026-12-16 20:41:47 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2107c6000000000e0003df
+2026-12-16 20:41:47 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2107c6000000000e0003df all comments, current_comment_cursor: 
+2026-12-16 20:41:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b2107c6000000000e0003df, comment_id: 6b21e4ae0000000034006bf9
+2026-12-16 20:41:48 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bba46000000001b02a8e9
+2026-12-16 20:41:48 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bba46000000001b02a8e9 all comments, current_comment_cursor: 
+2026-12-16 20:41:48 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bba46000000001b02a8e9, comment_id: 6b1bbc7b0000000032001e77
+2026-12-16 20:41:49 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1e3fb8000000000f02ae4e
+2026-12-16 20:41:49 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1e3fb8000000000f02ae4e all comments, current_comment_cursor: 
+2026-12-16 20:41:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1e3fb8000000000f02ae4e, comment_id: 6b1f2aef0000000034012827
+2026-12-16 20:41:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1e3fb8000000000f02ae4e, comment_id: 6b1eaef1000000002701ea7e
+2026-12-16 20:41:50 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1e3fb8000000000f02ae4e, comment_id: 6b1f508f000000002c02390b
+2026-12-16 20:41:50 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20f7f1000000001203b869
+2026-12-16 20:41:50 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20f7f1000000001203b869 all comments, current_comment_cursor: 
+2026-12-16 20:41:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20f7f1000000001203b869, comment_id: 6b224c30000000002c007ad3
+2026-12-16 20:41:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20f7f1000000001203b869, comment_id: 6b20f91f0000000030000e88
+2026-12-16 20:41:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20f7f1000000001203b869, comment_id: 6b2257210000000008018f9d
+2026-12-16 20:41:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20f7f1000000001203b869, comment_id: 6b214281000000002c0233ad
+2026-12-16 20:41:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20f7f1000000001203b869, comment_id: 6b210657000000003400c28c
+2026-12-16 20:41:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20f7f1000000001203b869, comment_id: 6b20fa5a0000000005035f2e
+2026-12-16 20:41:52 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20e69600000000150277fc
+2026-12-16 20:41:52 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20e69600000000150277fc all comments, current_comment_cursor: 
+2026-12-16 20:41:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e69600000000150277fc, comment_id: 6b210203000000003400db1d
+2026-12-16 20:41:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e69600000000150277fc, comment_id: 6b211479000000002c0266af
+2026-12-16 20:41:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e69600000000150277fc, comment_id: 6b2275ea00000000300035b0
+2026-12-16 20:41:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e69600000000150277fc, comment_id: 6b2275ee000000002f02daa1
+2026-12-16 20:41:54 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20e2240000000009016bee
+2026-12-16 20:41:54 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20e2240000000009016bee all comments, current_comment_cursor: 
+2026-12-16 20:41:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e2240000000009016bee, comment_id: 6b2114850000000030003866
+2026-12-16 20:41:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e2240000000009016bee, comment_id: 6b211a6d000000002c003a91
+2026-12-16 20:41:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e2240000000009016bee, comment_id: 6b211824000000002c01725c
+2026-12-16 20:41:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e2240000000009016bee, comment_id: 6b20f96d000000002c016ab5
+2026-12-16 20:41:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b20e2240000000009016bee, comment_id: 6b212015000000002c0386d6
+2026-12-16 20:41:55 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20b802000000000d032de9
+2026-12-16 20:41:55 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20b802000000000d032de9 all comments, current_comment_cursor: 
+2026-12-16 20:41:56 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fcc8f000000001003fc8c
+2026-12-16 20:41:56 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fcc8f000000001003fc8c all comments, current_comment_cursor: 
+2026-12-16 20:41:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc8f000000001003fc8c, comment_id: 6b1fce50000000002701d93a
+2026-12-16 20:41:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc8f000000001003fc8c, comment_id: 6b1fcca40000000034007662
+2026-12-16 20:41:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc8f000000001003fc8c, comment_id: 6b1fccae000000003a03381f
+2026-12-16 20:41:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc8f000000001003fc8c, comment_id: 6b1fccc4000000003401b915
+2026-12-16 20:41:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc8f000000001003fc8c, comment_id: 6b1fcc9c0000000017028474
+2026-12-16 20:41:58 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fbf1c000000000f031d48
+2026-12-16 20:41:58 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fbf1c000000000f031d48 all comments, current_comment_cursor: 
+2026-12-16 20:41:59 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fb842000000000902dbdd
+2026-12-16 20:41:59 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fb842000000000902dbdd all comments, current_comment_cursor: 
+2026-12-16 20:42:00 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa13a0000000026013514
+2026-12-16 20:42:00 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa13a0000000026013514 all comments, current_comment_cursor: 
+2026-12-16 20:42:01 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa132000000000c00e4bb
+2026-12-16 20:42:01 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa132000000000c00e4bb all comments, current_comment_cursor: 
+2026-12-16 20:42:03 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1eb74b0000000028011880
+2026-12-16 20:42:03 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1eb74b0000000028011880 all comments, current_comment_cursor: 
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b208e9700000000050372d0
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b224a1c000000003203c31f
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b1f8d84000000001702a17e
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b226d0c00000000330042b8
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b2257fb000000003201977b
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b1fd147000000002c022104
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b20f0b8000000003203f79d
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b2024110000000017028e47
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b1f9b33000000002c03b146
+2026-12-16 20:42:03 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b1fb46e000000003400d232
+2026-12-16 20:42:05 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b20ffec000000002c0138df
+2026-12-16 20:42:05 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1eb74b0000000028011880, comment_id: 6b1fb8bb00000000320181c6
+2026-12-16 20:42:06 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a7446000000000c00c361
+2026-12-16 20:42:06 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a7446000000000c00c361 all comments, current_comment_cursor: 
+2026-12-16 20:42:07 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cff13000000000901fd25
+2026-12-16 20:42:07 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cff13000000000901fd25 all comments, current_comment_cursor: 
+2026-12-16 20:42:08 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cbf90000000000f02b0d7
+2026-12-16 20:42:08 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cbf90000000000f02b0d7 all comments, current_comment_cursor: 
+2026-12-16 20:42:08 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b20079a000000003b00760a
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1f8aa5000000003b00671a
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1d477e000000003b0067af
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b20ecb5000000003202553c
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1d543d0000000005034893
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1cc05a000000002c033475
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1cc0f2000000002d000107
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1cd130000000002c033ae7
+2026-12-16 20:42:09 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1cc3c60000000034009dc6
+2026-12-16 20:42:10 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cbf90000000000f02b0d7, comment_id: 6b1cc054000000002c017fac
+2026-12-16 20:42:12 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 上海家教, page: 2
+2026-12-16 20:42:13 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:42:13 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1a7446000000000c00c361 is already crawled, skip
+2026-12-16 20:42:13 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1cff13000000000901fd25 is already crawled, skip
+2026-12-16 20:42:13 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1cbf90000000000f02b0d7 is already crawled, skip
+2026-12-16 20:42:13 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1e2b71000000000b006c16, title: 上海闵行学霸🎓高质量一对一陪读价格
+2026-12-16 20:42:15 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1ce61800000000290117de, title: 上海一对一❗️码住
+2026-12-16 20:42:16 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cd7d4000000000a03eeca, title: 华师大在读
+学生本人 叔叔阿姨看看我
+#我的大学兼职[话题]
+2026-12-16 20:42:17 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cc22c00000000060265e0, title: 坐标上海
+复旦大学
+擅长数学和英语
+数145英144
+时间充
+2026-12-16 20:42:19 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bcf0000000000130086e2, title: 叔叔阿姨你们好，周末周中都🈶🈳，可以吗？#复旦大学[话题]#
+2026-12-16 20:42:20 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cadfe000000001201fd34, title: 上海浦东惠南大学生一对一上门伴读#不懂就问有问必答[话题]#
+2026-12-16 20:42:21 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bea7d000000001100c3bd, title: 位置：上海
+华东师范大学
+课余时间想登半读
+擅长语数英全科
+
+2026-12-16 20:42:22 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bea6e000000001203c955, title: 上海的叔叔阿姨们你们好，我是华东师范的，性格开朗认真负责，周
+2026-12-16 20:42:24 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bcece0000000004024281, title: #上海交通大学[话题]# #伴读[话题]#  #一对一[话题
+2026-12-16 20:42:25 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bcae8000000000401dea4, title: 我是上交大学生
+耐心负责 性格开朗
+擅长沟通交流
+周中周末都
+2026-12-16 20:42:26 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bc88c000000000901806b, title: 坐标上海
+我是上海外国语大学的
+平时有时间
+可登🚪伴读
+性格
+2026-12-16 20:42:27 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1ba1e4000000000d0070f6, title: 上海数学
+2026-12-16 20:42:29 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1b9c620000000026013437, title: 帮娃找陪读
+2026-12-16 20:42:30 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1b9ada0000000006024504, title: 上海的叔叔阿姨们你们好
+我是华东师范的，研二
+拿过数学竞赛一
+2026-12-16 20:42:31 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a9301000000000d0392b4, title: 找英语家教
+2026-12-16 20:42:32 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a87a2000000000a03d458, title: 华师大在读
+中介勿扰
+#我的大学兼职[话题]# #上海[话题
+2026-12-16 20:42:33 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a878f0000000028021f7d, title: 同济学霸 认真负责 中介勿扰
+#同济大学[话题]# #上海宝
+2026-12-16 20:42:35 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b1a7446000000000c00c361', '6b1e2b71000000000b006c16', '6b1cff13000000000901fd25', '6b1ce61800000000290117de', '6b1cd7d4000000000a03eeca', '6b1cc22c00000000060265e0', '6b1cbf90000000000f02b0d7', '6b1bcf0000000000130086e2', '6b1cadfe000000001201fd34', '6b1bea7d000000001100c3bd', '6b1bea6e000000001203c955', '6b1bcece0000000004024281', '6b1bcae8000000000401dea4', '6b1bc88c000000000901806b', '6b1ba1e4000000000d0070f6', '6b1b9c620000000026013437', '6b1b9ada0000000006024504', '6b1a9301000000000d0392b4', '6b1a87a2000000000a03d458', '6b1a878f0000000028021f7d']
+2026-12-16 20:42:35 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1a7446000000000c00c361 is already crawled comments, skip
+2026-12-16 20:42:35 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1e2b71000000000b006c16
+2026-12-16 20:42:35 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1cff13000000000901fd25 is already crawled comments, skip
+2026-12-16 20:42:35 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1e2b71000000000b006c16 all comments, current_comment_cursor: 
+2026-12-16 20:42:35 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1cbf90000000000f02b0d7 is already crawled comments, skip
+2026-12-16 20:42:36 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1ce61800000000290117de
+2026-12-16 20:42:36 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1ce61800000000290117de all comments, current_comment_cursor: 
+2026-12-16 20:42:37 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cd7d4000000000a03eeca
+2026-12-16 20:42:37 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cd7d4000000000a03eeca all comments, current_comment_cursor: 
+2026-12-16 20:42:38 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cc22c00000000060265e0
+2026-12-16 20:42:38 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cc22c00000000060265e0 all comments, current_comment_cursor: 
+2026-12-16 20:42:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cc22c00000000060265e0, comment_id: 6b1d77cf000000002c033f13
+2026-12-16 20:42:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cc22c00000000060265e0, comment_id: 6b1f4d0a000000002c03b7bb
+2026-12-16 20:42:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cc22c00000000060265e0, comment_id: 6b1f4eb4000000002c03b1cb
+2026-12-16 20:42:41 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bcf0000000000130086e2
+2026-12-16 20:42:41 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bcf0000000000130086e2 all comments, current_comment_cursor: 
+2026-12-16 20:42:42 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cadfe000000001201fd34
+2026-12-16 20:42:42 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cadfe000000001201fd34 all comments, current_comment_cursor: 
+2026-12-16 20:42:42 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cadfe000000001201fd34, comment_id: 6b1cb15d000000002c011c94
+2026-12-16 20:42:43 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cadfe000000001201fd34, comment_id: 6b1d52e8000000002c014dd5
+2026-12-16 20:42:44 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cadfe000000001201fd34, comment_id: 6b1d52fc000000002c005b34
+2026-12-16 20:42:45 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bea7d000000001100c3bd
+2026-12-16 20:42:45 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bea7d000000001100c3bd all comments, current_comment_cursor: 
+2026-12-16 20:42:46 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bea6e000000001203c955
+2026-12-16 20:42:46 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bea6e000000001203c955 all comments, current_comment_cursor: 
+2026-12-16 20:42:47 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bcece0000000004024281
+2026-12-16 20:42:47 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bcece0000000004024281 all comments, current_comment_cursor: 
+2026-12-16 20:42:48 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bcae8000000000401dea4
+2026-12-16 20:42:48 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bcae8000000000401dea4 all comments, current_comment_cursor: 
+2026-12-16 20:42:49 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bc88c000000000901806b
+2026-12-16 20:42:49 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bc88c000000000901806b all comments, current_comment_cursor: 
+2026-12-16 20:42:51 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1ba1e4000000000d0070f6
+2026-12-16 20:42:51 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1ba1e4000000000d0070f6 all comments, current_comment_cursor: 
+2026-12-16 20:42:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1ba1e4000000000d0070f6, comment_id: 6b212e0a000000002c0059eb
+2026-12-16 20:42:51 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1ba1e4000000000d0070f6, comment_id: 6b1f70e60000000032003855
+2026-12-16 20:42:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1ba1e4000000000d0070f6, comment_id: 6b212ef00000000034019d1a
+2026-12-16 20:42:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1ba1e4000000000d0070f6, comment_id: 6b1f9027000000001702bd7a
+2026-12-16 20:42:52 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1b9c620000000026013437
+2026-12-16 20:42:52 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1b9c620000000026013437 all comments, current_comment_cursor: 
+2026-12-16 20:42:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1f6bb90000000013032600
+2026-12-16 20:42:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fb6f50000000032025797
+2026-12-16 20:42:52 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b212e150000000033006f67
+2026-12-16 20:42:53 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe9b0000000002c017292
+2026-12-16 20:42:54 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe9b4000000002c0062e0
+2026-12-16 20:42:55 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1d46b20000000005036645
+2026-12-16 20:42:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe980000000002c016848
+2026-12-16 20:42:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe9a1000000002c016f90
+2026-12-16 20:42:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe96f00000000050341e5
+2026-12-16 20:42:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe9cd000000002c017903
+2026-12-16 20:42:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe9790000000030001d99
+2026-12-16 20:42:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b208e6a000000002c03abfb
+2026-12-16 20:42:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b208e660000000005036d94
+2026-12-16 20:42:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b21082e000000002c00041c
+2026-12-16 20:42:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1ba72e000000002c02684d
+2026-12-16 20:42:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1bd9e3000000002f02c746
+2026-12-16 20:42:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1bd3d8000000003400d5d8
+2026-12-16 20:42:59 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b208e62000000002c007de5
+2026-12-16 20:42:59 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe9b80000000030002ba6
+2026-12-16 20:42:59 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b9c620000000026013437, comment_id: 6b1fe975000000002c03bcc8
+2026-12-16 20:42:59 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1b9ada0000000006024504
+2026-12-16 20:42:59 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1b9ada0000000006024504 all comments, current_comment_cursor: 
+2026-12-16 20:43:00 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a9301000000000d0392b4
+2026-12-16 20:43:00 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a9301000000000d0392b4 all comments, current_comment_cursor: 
+2026-12-16 20:43:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a9301000000000d0392b4, comment_id: 6b1b9aff000000002c007b23
+2026-12-16 20:43:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a9301000000000d0392b4, comment_id: 6b1aa60d000000003401a39d
+2026-12-16 20:43:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a9301000000000d0392b4, comment_id: 6b1e90a7000000003401199e
+2026-12-16 20:43:01 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a9301000000000d0392b4, comment_id: 6b214165000000002c01164b
+2026-12-16 20:43:02 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a9301000000000d0392b4, comment_id: 6b20e2ad0000000034010e92
+2026-12-16 20:43:03 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a87a2000000000a03d458
+2026-12-16 20:43:03 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a87a2000000000a03d458 all comments, current_comment_cursor: 
+2026-12-16 20:43:05 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a878f0000000028021f7d
+2026-12-16 20:43:05 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a878f0000000028021f7d all comments, current_comment_cursor: 
+2026-12-16 20:43:07 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 上海家教, page: 3
+2026-12-16 20:43:08 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:43:08 | INFO     | search_handler.py:search:230                                 - [SearchHandler.search] Reached max notes count: 40
+2026-12-16 20:43:08 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=上海家教 finished, data_found=True, error=False, status=1
+2026-12-16 20:43:08 | INFO     | search_handler.py:search:162                                 - [SearchHandler.search] Current search keyword: 广东家教
+2026-12-16 20:43:08 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 广东家教, page: 1
+2026-12-16 20:43:08 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:43:09 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2271b3000000000d03aa37, title: 广东同城#广东家教[话题]##广东伴读[话题]##广东陪读[
+2026-12-16 20:43:10 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bd66b0000000014021b5a, title: 我是港中深的，擅长数和英，目前四六已过，时间充裕，🉑️带小盆
+2026-12-16 20:43:11 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22683b0000000013007a42, title: 坐标 广州
+我在广州大学
+情绪稳定 耐心负责
+可登门绊读
+周
+2026-12-16 20:43:12 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1e713f000000001003fcbb, title: 我是中山大学的，拿过数学竞赛1⃣等奖，登🚪半讀，目前4⃣6⃣
+2026-12-16 20:43:14 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fe7ee0000000006026f37, title: #广州[话题]# #广州本地[话题]# #广州同城[话题]#
+2026-12-16 20:43:15 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fc51f000000001203d359, title: 我是中山大学的，女生，想登門伴讀。高考数140，英137，性
+2026-12-16 20:43:16 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2266c6000000002801068e, title: 中介勿扰。
+我在#广州[话题]##广州家长[话题]##广州同
+2026-12-16 20:43:17 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b226693000000001203d5c0, title: 广州的叔叔阿姨你们好，可以给我一次机会吗，登門绊讀#广东外语
+2026-12-16 20:43:19 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2266160000000029012dbd, title: 不管基础怎么样，我都可以带#中山大学[话题]# #广州[话题
+2026-12-16 20:43:20 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b22656c000000000d0306e1, title: 我在#广州[话题]# #广州同城[话题]# #陪读[话题]#
+2026-12-16 20:43:21 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fc9c5000000000401aab9, title: 我是中大的，女生，数学系的，想登門伴讀，喜欢小盆友，能和小盆
+2026-12-16 20:43:22 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2264d2000000002a00619d, title: 广州
+暨南大学
+大三在讀
+性格活潑開朗陽光
+認真 負責 會溝
+2026-12-16 20:43:24 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b225a44000000001600a146, title: 坐标广州，我是中山大的
+2026-12-16 20:43:25 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1bd0cc0000000028022912, title: 坐标#广州[话题]# #广州同城[话题]# #广州家长[话题
+2026-12-16 20:43:26 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b224d27000000000a03ccdd, title: 中大在讀可以吗？
+2026-12-16 20:43:28 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b223a9a000000000a03d8a2, title: 中山大在讀可以吗？
+2026-12-16 20:43:29 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a7b60000000001100f180, title: 坐标深圳，中山大在讀
+2026-12-16 20:43:30 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b2214e7000000002a00e281, title: 叔叔阿姨你们好  大三学生 性格开朗 时间充裕 #广州家长[
+2026-12-16 20:43:31 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1b970b000000000d03a826, title: 中山大学在读
+2026-12-16 20:43:33 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1cb7ff000000002503b03b, title: 坐标东莞！🈶吗？
+2026-12-16 20:43:34 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b2271b3000000000d03aa37', '6b1bd66b0000000014021b5a', '6b22683b0000000013007a42', '6b1e713f000000001003fcbb', '6b1fe7ee0000000006026f37', '6b1fc51f000000001203d359', '6b2266c6000000002801068e', '6b226693000000001203d5c0', '6b2266160000000029012dbd', '6b22656c000000000d0306e1', '6b1fc9c5000000000401aab9', '6b2264d2000000002a00619d', '6b225a44000000001600a146', '6b1bd0cc0000000028022912', '6b224d27000000000a03ccdd', '6b223a9a000000000a03d8a2', '6b1a7b60000000001100f180', '6b2214e7000000002a00e281', '6b1b970b000000000d03a826', '6b1cb7ff000000002503b03b']
+2026-12-16 20:43:34 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2271b3000000000d03aa37
+2026-12-16 20:43:34 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2271b3000000000d03aa37 all comments, current_comment_cursor: 
+2026-12-16 20:43:35 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bd66b0000000014021b5a
+2026-12-16 20:43:35 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bd66b0000000014021b5a all comments, current_comment_cursor: 
+2026-12-16 20:43:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bd66b0000000014021b5a, comment_id: 6b210082000000002d00304f
+2026-12-16 20:43:36 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1bd66b0000000014021b5a, comment_id: 6b210159000000003401a588
+2026-12-16 20:43:36 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22683b0000000013007a42
+2026-12-16 20:43:36 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22683b0000000013007a42 all comments, current_comment_cursor: 
+2026-12-16 20:43:38 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1e713f000000001003fcbb
+2026-12-16 20:43:38 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1e713f000000001003fcbb all comments, current_comment_cursor: 
+2026-12-16 20:43:39 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fe7ee0000000006026f37
+2026-12-16 20:43:39 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fe7ee0000000006026f37 all comments, current_comment_cursor: 
+2026-12-16 20:43:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fe7ee0000000006026f37, comment_id: 6b209929000000002c033868
+2026-12-16 20:43:40 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fc51f000000001203d359
+2026-12-16 20:43:40 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fc51f000000001203d359 all comments, current_comment_cursor: 
+2026-12-16 20:43:41 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2266c6000000002801068e
+2026-12-16 20:43:41 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2266c6000000002801068e all comments, current_comment_cursor: 
+2026-12-16 20:43:42 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b226693000000001203d5c0
+2026-12-16 20:43:42 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b226693000000001203d5c0 all comments, current_comment_cursor: 
+2026-12-16 20:43:43 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2266160000000029012dbd
+2026-12-16 20:43:43 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2266160000000029012dbd all comments, current_comment_cursor: 
+2026-12-16 20:43:45 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b22656c000000000d0306e1
+2026-12-16 20:43:45 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b22656c000000000d0306e1 all comments, current_comment_cursor: 
+2026-12-16 20:43:46 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fc9c5000000000401aab9
+2026-12-16 20:43:46 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fc9c5000000000401aab9 all comments, current_comment_cursor: 
+2026-12-16 20:43:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fc9c5000000000401aab9, comment_id: 6b21ef2a000000002c003142
+2026-12-16 20:43:46 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fc9c5000000000401aab9, comment_id: 6b2146d500000000330064a0
+2026-12-16 20:43:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fc9c5000000000401aab9, comment_id: 6b21f4e1000000002c002704
+2026-12-16 20:43:47 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fc9c5000000000401aab9, comment_id: 6b21f4fa000000002c002b95
+2026-12-16 20:43:47 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2264d2000000002a00619d
+2026-12-16 20:43:47 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2264d2000000002a00619d all comments, current_comment_cursor: 
+2026-12-16 20:43:49 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b225a44000000001600a146
+2026-12-16 20:43:49 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b225a44000000001600a146 all comments, current_comment_cursor: 
+2026-12-16 20:43:50 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1bd0cc0000000028022912
+2026-12-16 20:43:50 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1bd0cc0000000028022912 all comments, current_comment_cursor: 
+2026-12-16 20:43:51 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b224d27000000000a03ccdd
+2026-12-16 20:43:51 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b224d27000000000a03ccdd all comments, current_comment_cursor: 
+2026-12-16 20:43:52 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b223a9a000000000a03d8a2
+2026-12-16 20:43:52 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b223a9a000000000a03d8a2 all comments, current_comment_cursor: 
+2026-12-16 20:43:53 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a7b60000000001100f180
+2026-12-16 20:43:53 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a7b60000000001100f180 all comments, current_comment_cursor: 
+2026-12-16 20:43:54 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b2214e7000000002a00e281
+2026-12-16 20:43:54 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b2214e7000000002a00e281 all comments, current_comment_cursor: 
+2026-12-16 20:43:56 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1b970b000000000d03a826
+2026-12-16 20:43:56 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1b970b000000000d03a826 all comments, current_comment_cursor: 
+2026-12-16 20:43:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b970b000000000d03a826, comment_id: 6b1b9714000000002701d484
+2026-12-16 20:43:56 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1b970b000000000d03a826, comment_id: 6b1b971b0000000033007b67
+2026-12-16 20:43:57 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1cb7ff000000002503b03b
+2026-12-16 20:43:57 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1cb7ff000000002503b03b all comments, current_comment_cursor: 
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1f6a8f000000003401971c
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b214fd2000000003400dda6
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1ff7c7000000002c0014f4
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1cdc25000000003400d4d5
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1ce2f7000000003b005c7c
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1d5b9a000000002c0038f9
+2026-12-16 20:43:57 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1d2e36000000003a0303a1
+2026-12-16 20:43:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1df0a10000000005035dcf
+2026-12-16 20:43:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1d5e850000000034017938
+2026-12-16 20:43:58 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1e3e14000000002c005723
+2026-12-16 20:43:59 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1cb7ff000000002503b03b, comment_id: 6b1e9f51000000003a0306a0
+2026-12-16 20:44:01 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 广东家教, page: 2
+2026-12-16 20:44:02 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:44:02 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1fa55f0000000029010f76 is already crawled, skip
+2026-12-16 20:44:02 | INFO     | note_processor.py:batch_get_note_list:132                    - [NoteProcessor.batch_get_notes] Note 6b1fa1d900000000090182f0 is already crawled, skip
+2026-12-16 20:44:02 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b20b49d000000001b02baba, title: #一对一[话题]# #陪读[话题]# #补习[话题]# #辅
+2026-12-16 20:44:03 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b200fc3000000000902f866, title: 本人脾气温和有耐心 有过3年的家教经验 价格亲民！寒假弯道超
+2026-12-16 20:44:04 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1feaf6000000000901f12a, title: 广东省珠海市小提琴老师｜本科
+姓名：谭老师
+教龄：4年
+毕业
+2026-12-16 20:44:06 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fe787000000000c00f8af, title: 广大大三学生，想找伴读家长
+2026-12-16 20:44:07 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fd69c000000000902d693, title: 坐标 广州 我是中山大学的
+2026-12-16 20:44:08 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fd6780000000015025ac1, title: 广州的叔叔阿姨们你们好
+2026-12-16 20:44:09 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fcd0b000000000401bf99, title: 大三在讀生
+广州的叔叔阿姨 你们好我是广州大学的在讀生，前有
+2026-12-16 20:44:11 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fcc76000000001401b9d7, title: 【番禺南村·陪读兼职】
+📍 地点：广州番禺区南村镇（具体地址
+2026-12-16 20:44:12 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1a81aa0000000013006153, title: #广州[话题]# #陪读[话题]# #广州妈妈[话题]# #
+2026-12-16 20:44:13 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fc1b6000000000b006b41, title: 广理工找家教！
+2026-12-16 20:44:15 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fc16c000000000d007152, title: 大三在讀生
+广州的叔叔阿姨 你们好我是广州大学的在讀生，前有
+2026-12-16 20:44:16 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fc157000000001203fa3d, title: 华师大找伴读
+广州｜华师大三
+广州的叔叔阿姨好，我是华师大三
+2026-12-16 20:44:17 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fc136000000000d031162, title: 广州的叔叔阿姨们，我是中山大学大三的学生，想找一份登🚪半讀，
+2026-12-16 20:44:18 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1faeca0000000016008939, title: 坐标广州
+坐标广州 我是中山大学的
+广州的叔叔阿姨你们好，喜
+2026-12-16 20:44:19 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa6cb000000001003f01d, title: 坐标广州 ！空闲大学生，本科及以上#广州#广州同城 #大学生
+2026-12-16 20:44:21 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa698000000001b029d94, title: 我在广州
+2026-12-16 20:44:22 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa282000000000b039ccc, title: 坐标广州 华师大 学生本人#大学大学生[话题]# #广州[话
+2026-12-16 20:44:23 | INFO     | __init__.py:update_xhs_note:59                               - [store.xhs.update_xhs_note] xhs note, id: 6b1fa26d000000001300ae29, title: 坐标：广州
+中山大在读
+时间充裕
+#大学生蒹职[话题]# #
+2026-12-16 20:44:24 | INFO     | comment_processor.py:batch_get_note_comments:62              - [CommentProcessor.batch_get_note_comments] Begin batch get note comments, note list: ['6b20b49d000000001b02baba', '6b200fc3000000000902f866', '6b1feaf6000000000901f12a', '6b1fe787000000000c00f8af', '6b1fd69c000000000902d693', '6b1fd6780000000015025ac1', '6b1fcd0b000000000401bf99', '6b1fcc76000000001401b9d7', '6b1a81aa0000000013006153', '6b1fc1b6000000000b006b41', '6b1fc16c000000000d007152', '6b1fc157000000001203fa3d', '6b1fc136000000000d031162', '6b1faeca0000000016008939', '6b1fa6cb000000001003f01d', '6b1fa698000000001b029d94', '6b1fa55f0000000029010f76', '6b1fa282000000000b039ccc', '6b1fa26d000000001300ae29', '6b1fa1d900000000090182f0']
+2026-12-16 20:44:24 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b20b49d000000001b02baba
+2026-12-16 20:44:24 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b20b49d000000001b02baba all comments, current_comment_cursor: 
+2026-12-16 20:44:24 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1fa55f0000000029010f76 is already crawled comments, skip
+2026-12-16 20:44:24 | INFO     | comment_processor.py:batch_get_note_comments:72              - [CommentProcessor.batch_get_note_comments] Note 6b1fa1d900000000090182f0 is already crawled comments, skip
+2026-12-16 20:44:25 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b200fc3000000000902f866
+2026-12-16 20:44:25 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b200fc3000000000902f866 all comments, current_comment_cursor: 
+2026-12-16 20:44:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b20874d000000002c00024c
+2026-12-16 20:44:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b21e2720000000034011079
+2026-12-16 20:44:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b2014d7000000002c025c42
+2026-12-16 20:44:26 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b201503000000002c0387e6
+2026-12-16 20:44:27 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b20cece000000002c026f7e
+2026-12-16 20:44:27 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b20ec65000000002c0314c3
+2026-12-16 20:44:27 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b200fc3000000000902f866, comment_id: 6b20ec9800000000300032ec
+2026-12-16 20:44:28 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1feaf6000000000901f12a
+2026-12-16 20:44:28 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1feaf6000000000901f12a all comments, current_comment_cursor: 
+2026-12-16 20:44:29 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fe787000000000c00f8af
+2026-12-16 20:44:29 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fe787000000000c00f8af all comments, current_comment_cursor: 
+2026-12-16 20:44:31 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fd69c000000000902d693
+2026-12-16 20:44:31 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fd69c000000000902d693 all comments, current_comment_cursor: 
+2026-12-16 20:44:32 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fd6780000000015025ac1
+2026-12-16 20:44:32 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fd6780000000015025ac1 all comments, current_comment_cursor: 
+2026-12-16 20:44:33 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fcd0b000000000401bf99
+2026-12-16 20:44:33 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fcd0b000000000401bf99 all comments, current_comment_cursor: 
+2026-12-16 20:44:34 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fcc76000000001401b9d7
+2026-12-16 20:44:34 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fcc76000000001401b9d7 all comments, current_comment_cursor: 
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b20a1d7000000003400d402
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b213e20000000002f02d7ee
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b20decf0000000034009a35
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b20b5480000000034013d64
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b1fd6e8000000003300774f
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b200c6b000000002c031cda
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b2015f2000000003b00547d
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b1fd1d4000000002c002e0e
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b1fd345000000002c004198
+2026-12-16 20:44:35 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b1fccf70000000030000443
+2026-12-16 20:44:36 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b20b74c000000002f02c43f
+2026-12-16 20:44:37 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b213ea2000000002c0040b7
+2026-12-16 20:44:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b1fd46400000000320010be
+2026-12-16 20:44:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b1fd55e0000000017028a73
+2026-12-16 20:44:38 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fcc76000000001401b9d7, comment_id: 6b20c238000000002f02c4c8
+2026-12-16 20:44:39 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1a81aa0000000013006153
+2026-12-16 20:44:39 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1a81aa0000000013006153 all comments, current_comment_cursor: 
+2026-12-16 20:44:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a81aa0000000013006153, comment_id: 6b1ee030000000002c015964
+2026-12-16 20:44:39 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a81aa0000000013006153, comment_id: 6b1b63ea000000003400c6cf
+2026-12-16 20:44:40 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a81aa0000000013006153, comment_id: 6b1f53b6000000002c020385
+2026-12-16 20:44:41 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1a81aa0000000013006153, comment_id: 6b1f53df000000002c020a96
+2026-12-16 20:44:42 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fc1b6000000000b006b41
+2026-12-16 20:44:42 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fc1b6000000000b006b41 all comments, current_comment_cursor: 
+2026-12-16 20:44:43 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fc16c000000000d007152
+2026-12-16 20:44:43 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fc16c000000000d007152 all comments, current_comment_cursor: 
+2026-12-16 20:44:44 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fc157000000001203fa3d
+2026-12-16 20:44:44 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fc157000000001203fa3d all comments, current_comment_cursor: 
+2026-12-16 20:44:45 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fc136000000000d031162
+2026-12-16 20:44:45 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fc136000000000d031162 all comments, current_comment_cursor: 
+2026-12-16 20:44:46 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1faeca0000000016008939
+2026-12-16 20:44:46 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1faeca0000000016008939 all comments, current_comment_cursor: 
+2026-12-16 20:44:48 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa6cb000000001003f01d
+2026-12-16 20:44:48 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa6cb000000001003f01d all comments, current_comment_cursor: 
+2026-12-16 20:44:48 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fa6cb000000001003f01d, comment_id: 6b1fa6e3000000001702bb43
+2026-12-16 20:44:48 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fa6cb000000001003f01d, comment_id: 6b1fbf4100000000300020d7
+2026-12-16 20:44:48 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fa6cb000000001003f01d, comment_id: 6b1fb29e000000003a03376e
+2026-12-16 20:44:49 | INFO     | __init__.py:update_xhs_note_comment:96                       - [store.xhs.update_xhs_note_comment] xhs note comment, note_id: 6b1fa6cb000000001003f01d, comment_id: 6b1fa6f40000000034006ca6
+2026-12-16 20:44:49 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa698000000001b029d94
+2026-12-16 20:44:49 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa698000000001b029d94 all comments, current_comment_cursor: 
+2026-12-16 20:44:50 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa282000000000b039ccc
+2026-12-16 20:44:50 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa282000000000b039ccc all comments, current_comment_cursor: 
+2026-12-16 20:44:51 | INFO     | comment_processor.py:get_comments_async_task:105             - [CommentProcessor.get_comments_async_task] Begin get note id comments 6b1fa26d000000001300ae29
+2026-12-16 20:44:51 | INFO     | comment_processor.py:get_note_all_comments:149               - [CommentProcessor.get_note_all_comments] Begin get note 6b1fa26d000000001300ae29 all comments, current_comment_cursor: 
+2026-12-16 20:44:54 | INFO     | search_handler.py:search:196                                 - [SearchHandler.search] search xhs keyword: 广东家教, page: 3
+2026-12-16 20:44:54 | INFO     | search_handler.py:search:206                                 - [SearchHandler.search] Search notes res count:22
+2026-12-16 20:44:54 | INFO     | search_handler.py:search:230                                 - [SearchHandler.search] Reached max notes count: 40
+2026-12-16 20:44:54 | INFO     | search_handler.py:search:323                                 - [SearchHandler.search] keyword=广东家教 finished, data_found=True, error=False, status=1
+2026-12-16 20:44:54 | INFO     | core.py:start:140                                            - [XiaoHongShuCrawler.start] Xhs Crawler finished ...
+2026-12-16 20:44:54 | INFO     | db.py:close:72                                               - [close] close mediacrawler db connection
