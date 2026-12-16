@@ -11,8 +11,8 @@ RELATION_DB_NAME = os.getenv("RELATION_DB_NAME", "media_crawler_pro")
 # RELATION_DB_PWD = os.getenv("RELATION_DB_PWD", "root")
 
 # 远程数据库配置信息
-RELATION_DB_HOST = os.getenv("RELATION_DB_HOST", "202.140.140.251")
-RELATION_DB_PWD = os.getenv("RELATION_DB_PWD", "X2mnJIvAl393sTOw")
+RELATION_DB_HOST = os.getenv("RELATION_DB_HOST", "127.0.0.1")
+RELATION_DB_PWD = os.getenv("RELATION_DB_PWD", "root")
 
 # redis config
 REDIS_DB_HOST = os.getenv("REDIS_DB_HOST", "127.0.0.1")  # your redis host
